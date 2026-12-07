@@ -6,10 +6,11 @@ Run after the Cairn module has compiled:
 
 Or, with the editor open: Tools > Execute Python Script, and choose this file.
 
-The script creates the World Partition map, imports the 8129x2033 heightfield with
-edit layers enabled, places water zones and water bodies, and wires the terrain
-and foliage master materials. Re-running it keeps assets that already exist and
-does not import a second landscape.
+The script duplicates the OpenWorld template to /Game/Maps/CairnReach, builds
+materials, physical materials, the weather collection, and the footstep MetaSounds.
+UE 5.5 Python cannot create a Landscape. Import cairn_reach.r16 by hand with
+Enable Edit Layers checked, then run the script again. The second run assigns the
+terrain material, the runtime virtual texture, and the water zones.
 """
 
 from __future__ import annotations
@@ -64,19 +65,12 @@ def get_or_create(asset_tools, name: str, folder: str, asset_class, factory):
     return asset
 
 
-def enable_world_partition(world) -> None:
-    settings = world.get_world_settings()
-    if set_prop(settings, ("b_enable_world_partition", "enable_world_partition"), True):
-        log("World Partition enabled on world settings.")
-        return
-    partition = None
-    try:
-        partition = world.get_editor_property("world_partition")
-    except Exception:
-        partition = None
-    if partition is None:
-        fail("Could not enable World Partition. The world settings property was rejected.")
-    log("World Partition object is already present.")
+def make_factory(*class_names):
+    for name in class_names:
+        factory_class = getattr(unreal, name, None)
+        if factory_class is not None:
+            return factory_class()
+    fail(f"Missing asset factory. Tried: {', '.join(class_names)}")
 
 
 def create_data_layers(asset_tools) -> None:
@@ -95,32 +89,19 @@ def create_data_layers(asset_tools) -> None:
     )
     folder = "/Game/Maps/DataLayers"
     for name in names:
-        asset = get_or_create(asset_tools, name, folder, unreal.DataLayerAsset, None)
-        created = False
-        for method_name in ("add_data_layer", "create_data_layer"):
-            method = getattr(subsystem, method_name, None)
-            if method is None:
-                continue
-            try:
-                method(asset)
-                created = True
-                break
-            except TypeError:
-                try:
-                    params = unreal.DataLayerCreationParameters()
-                    set_prop(params, ("data_layer_asset",), asset)
-                    set_prop(params, ("is_private", "b_is_private"), False)
-                    method(params)
-                    created = True
-                    break
-                except Exception as exc:
-                    warn(f"{method_name}({name}) failed: {exc}")
-            except Exception as exc:
-                warn(f"{method_name}({name}) failed: {exc}")
-        if not created:
-            warn(f"Data layer asset {name} exists at {folder}, but no editor method accepted it.")
-        else:
-            log(f"Data layer {name}")
+        factory = make_factory("DataLayerAssetFactory", "DataLayerFactory")
+        asset = get_or_create(asset_tools, name, folder, unreal.DataLayerAsset, factory)
+        if not hasattr(subsystem, "create_data_layer_instance"):
+            fail("DataLayerEditorSubsystem.create_data_layer_instance is missing. This script targets UE 5.5.")
+        try:
+            subsystem.create_data_layer_instance(asset)
+            log(f"Data layer instance {name}")
+        except Exception as exc:
+            text = str(exc).lower()
+            if "already" in text or "exist" in text or "duplicate" in text:
+                log(f"Data layer instance {name} is already in the level.")
+            else:
+                fail(f"create_data_layer_instance({name}) failed: {exc}")
 
 
 def create_hlod(asset_tools, world) -> None:
@@ -165,52 +146,46 @@ def find_landscape():
     return None
 
 
-def import_landscape(contract: dict, heights_cm, width: int, height: int):
-    existing = find_landscape()
-    if existing is not None:
-        log("Landscape already exists. Leaving the heightfield alone.")
-        return existing
-
-    landscapes = unreal.get_editor_subsystem(unreal.LandscapeEditorSubsystem)
-    if landscapes is None or not hasattr(landscapes, "create_landscape"):
-        fail("LandscapeEditorSubsystem.create_landscape is not available in this editor.")
-
-    scale = unreal.Vector(
-        float(contract["scale_xy_cm"]),
-        float(contract["scale_xy_cm"]),
-        float(contract["z_scale_cm"]),
+def landscape_import_steps(root: str, contract: dict) -> str:
+    heightmap = os.path.join(root, "ContentSource", "dem", "cairn_reach.r16")
+    return (
+        "UE 5.5 Python cannot create a Landscape. Import the heightfield, then run this script again.\n"
+        "1. Open Landscape mode and choose Import from File. Do not use Create New.\n"
+        "2. Heightmap File: "
+        f"{heightmap}\n"
+        "   Enable Edit Layers: checked. Water carving cannot turn this on after the landscape exists.\n"
+        f"   Section Size: {int(contract['section_size'])}. "
+        f"Sections Per Component: {int(contract['sections_per_component'])}. "
+        f"Number of Components: {int(contract['components_x'])} x {int(contract['components_y'])}.\n"
+        f"   Scale X = Y = {float(contract['scale_xy_cm'])}, Z = {float(contract['z_scale_cm'])}.\n"
+        "   Leave Flip Y Axis unchecked. Row 0 of the file is the south edge.\n"
+        "3. Click Import. Save the level. Run Scripts/EditorPython/bootstrap_cairn.py again.\n"
+        "   The second run assigns M_CairnTerrain, RVT_CairnTerrain, and the Water Zones."
     )
-    landscape = landscapes.create_landscape(
-        unreal.Vector(400000.0, 100000.0, 0.0),
-        unreal.Rotator(0.0, 0.0, 0.0),
-        scale,
-        unreal.IntPoint(int(contract["components_x"]), int(contract["components_y"])),
-        int(contract["sections_per_component"]),
-        int(contract["section_size"]),
-    )
-    if landscape is None:
-        fail("create_landscape returned None.")
 
-    enabled = set_prop(landscape, ("b_can_have_layers_content", "can_have_layers_content"), True)
-    if not enabled:
-        fail("Could not enable Landscape edit layers. Water carving requires bCanHaveLayersContent at creation.")
-    log("Landscape edit layers are on.")
 
-    written = False
-    last_error = None
-    for layer_name in ("", "Layer", "Height"):
+def configure_existing_landscape(landscape, material, rvt) -> None:
+    if not set_prop(landscape, ("landscape_material",), material):
+        fail("Could not assign M_CairnTerrain to the landscape.")
+    try:
+        current = list(landscape.get_editor_property("runtime_virtual_textures"))
+    except Exception:
+        current = []
+    if rvt not in current:
+        current.append(rvt)
+        if not set_prop(landscape, ("runtime_virtual_textures",), current):
+            fail("Could not add RVT_CairnTerrain to the landscape.")
+    layers_on = None
+    for prop in ("b_can_have_layers_content", "can_have_layers_content"):
         try:
-            landscapes.set_heightmap_data(landscape, layer_name, heights_cm)
-            written = True
-            log(f"Heightfield written ({width}x{height}) on layer '{layer_name}'.")
+            layers_on = landscape.get_editor_property(prop)
             break
-        except Exception as exc:
-            last_error = exc
-    if not written:
-        fail(f"set_heightmap_data failed: {last_error}")
-
-    recenter_landscape(landscape)
-    return landscape
+        except Exception:
+            continue
+    if layers_on is False:
+        warn("This landscape was imported without Enable Edit Layers. Water will not carve it. Reimport.")
+    else:
+        log("Landscape material and runtime virtual texture are assigned.")
 
 
 def recenter_landscape(landscape) -> None:
@@ -248,6 +223,10 @@ def thalweg_samples(heights_cm, width: int, height: int, scale_xy: float, stride
 
 def spawn(actor_class, location, name: str):
     subsystem = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
+    for actor in subsystem.get_all_level_actors():
+        if actor.get_actor_label() == name:
+            log(f"{name} is already in the level.")
+            return actor
     actor = subsystem.spawn_actor_from_class(actor_class, unreal.Vector(location[0], location[1], location[2]))
     if actor is None:
         fail(f"Could not spawn {name}.")
@@ -406,7 +385,7 @@ def create_rvt(asset_tools):
         "RVT_CairnTerrain",
         "/Game/Art/VirtualTextures",
         unreal.RuntimeVirtualTexture,
-        None,
+        make_factory("RuntimeVirtualTextureFactory"),
     )
     material_type = getattr(unreal, "RuntimeVirtualTextureMaterialType", None)
     if material_type is not None:
@@ -426,10 +405,12 @@ def create_rvt(asset_tools):
 
 
 def connect(source, source_pin: str, dest, dest_pin: str) -> None:
-    pins = (source_pin,) if source_pin else ("", "RGB", "Result", "Output")
-    for pin in pins:
-        if unreal.MaterialEditingLibrary.connect_material_expressions(source, pin, dest, dest_pin):
-            return
+    source_pins = (source_pin,) if source_pin else ("", "RGB", "Result", "Output")
+    dest_pins = dest_pin if isinstance(dest_pin, (tuple, list)) else (dest_pin,)
+    for pin in source_pins:
+        for target in dest_pins:
+            if unreal.MaterialEditingLibrary.connect_material_expressions(source, pin, dest, target):
+                return
     fail(f"Could not connect '{source_pin}' to {dest_pin}.")
 
 
@@ -489,32 +470,38 @@ def add(material, a, a_pin, b, b_pin, x, y):
     return node
 
 
-def build_terrain_material(asset_tools, mpc, rvt):
+def build_terrain_material(asset_tools, mpc):
     factory = unreal.MaterialFactoryNew()
     material = get_or_create(asset_tools, "M_CairnTerrain", "/Game/Art/Materials", unreal.Material, factory)
-    existing = None
-    try:
-        existing = material.get_editor_property("expressions")
-    except Exception:
-        existing = None
-    if existing:
-        log("M_CairnTerrain already has a graph.")
-        return material
-    set_prop(material, ("b_used_with_landscape", "used_with_landscape"), True)
     lib = unreal.MaterialEditingLibrary
+    lib.delete_all_material_expressions(material)
+    set_prop(material, ("b_used_with_landscape", "used_with_landscape"), True)
 
     uv = expr(material, unreal.MaterialExpressionTextureCoordinate, -1800, 0)
     tiling = scalar_param(material, "HexTiling", 8.0, -1800, 160)
+    scaled_uv = multiply(material, uv, "", tiling, "", -1600, 80)
+    ddx = expr(material, unreal.MaterialExpressionDDX, -1400, 220)
+    ddy = expr(material, unreal.MaterialExpressionDDY, -1400, 340)
+    connect(scaled_uv, "", ddx, "")
+    connect(scaled_uv, "", ddy, "")
     hex_class = unreal.MaterialExpressionCairnHexTiling
     hex_node = expr(material, hex_class, -1500, 0)
     connect(uv, "", hex_node, "UV")
     connect(tiling, "", hex_node, "Tiling")
+    derivative = getattr(unreal.TextureMipValueMode, "TMVM_DERIVATIVE", None)
+    if derivative is None:
+        fail("TextureMipValueMode.TMVM_DERIVATIVE is missing. Hex samples need derivative mips.")
 
     samples = []
     for index, pin in enumerate(("UV0", "UV1", "UV2")):
         sample = expr(material, unreal.MaterialExpressionTextureSampleParameter2D, -1100, index * 180)
         set_prop(sample, ("parameter_name",), "T_Albedo")
-        connect(hex_node, pin, sample, "UVs")
+        if derivative is not None:
+            set_prop(sample, ("mip_value_mode",), derivative)
+        connect(hex_node, pin, sample, ("UVs", "Coordinates"))
+        # Derivatives of the unoffset UV * Tiling. The hashed hex UVs must not drive the mip.
+        connect(ddx, "", sample, ("DDX(UVs)", "DDX", "CoordinatesDX"))
+        connect(ddy, "", sample, ("DDY(UVs)", "DDY", "CoordinatesDY"))
         weight = component_mask(material, hex_node, "", (index == 0, index == 1, index == 2, False), -800, index * 180)
         samples.append(multiply(material, sample, "RGB", weight, "", -600, index * 180))
     summed = add(material, samples[0], "", samples[1], "", -360, 80)
@@ -525,8 +512,8 @@ def build_terrain_material(asset_tools, mpc, rvt):
     use_scan = expr(material, unreal.MaterialExpressionStaticSwitchParameter, 40, 200)
     set_prop(use_scan, ("parameter_name",), "UseScannedAlbedo")
     set_prop(use_scan, ("default_value",), False)
-    connect(soil, "", use_scan, "A")
-    connect(summed, "", use_scan, "B")
+    connect(soil, "", use_scan, "False")
+    connect(summed, "", use_scan, "True")
 
     world = expr(material, unreal.MaterialExpressionWorldPosition, -200, 520)
     camera = expr(material, unreal.MaterialExpressionCameraPositionWS, -200, 680)
@@ -564,7 +551,6 @@ def build_terrain_material(asset_tools, mpc, rvt):
     connect_property(normal, "", unreal.MaterialProperty.MP_NORMAL)
 
     rvt_out = expr(material, unreal.MaterialExpressionRuntimeVirtualTextureOutput, 900, 700)
-    set_prop(rvt_out, ("virtual_texture",), rvt)
     connect(wet, "", rvt_out, "BaseColor")
     connect(wet, "RoughnessOut", rvt_out, "Roughness")
 
@@ -588,14 +574,7 @@ def build_foliage_material(asset_tools, mpc):
     lib = unreal.MaterialEditingLibrary
     factory = unreal.MaterialFactoryNew()
     material = get_or_create(asset_tools, "M_CairnFoliageTrunk", "/Game/Art/Materials", unreal.Material, factory)
-    existing = None
-    try:
-        existing = material.get_editor_property("expressions")
-    except Exception:
-        existing = None
-    if existing:
-        log("M_CairnFoliageTrunk already has a graph.")
-        return material
+    lib.delete_all_material_expressions(material)
     set_prop(material, ("two_sided", "b_two_sided"), True)
 
     albedo = expr(material, unreal.MaterialExpressionConstant3Vector, -200, 0)
@@ -686,17 +665,136 @@ def place_atmosphere() -> None:
     log("Placed CairnAtmosphere.")
 
 
-def open_map(asset_tools) -> None:
-    map_path = "/Game/Maps/CairnReach"
+def editor_world():
+    subsystem = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
+    if subsystem is None:
+        fail("UnrealEditorSubsystem is not available.")
+    return subsystem.get_editor_world()
+
+
+def save_current_level() -> None:
     levels = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
+    if levels is not None and hasattr(levels, "save_current_level"):
+        levels.save_current_level()
+        return
+    unreal.EditorLoadingAndSavingUtils.save_current_level()
+
+
+def open_map() -> None:
+    map_path = "/Game/Maps/CairnReach"
+    template = "/Engine/Maps/Templates/OpenWorld"
+    levels = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
+    if levels is None:
+        fail("LevelEditorSubsystem is not available.")
     if unreal.EditorAssetLibrary.does_asset_exist(map_path):
         levels.load_level(map_path)
         log("Loaded existing CairnReach.")
         return
     if not unreal.EditorAssetLibrary.does_directory_exist("/Game/Maps"):
         unreal.EditorAssetLibrary.make_directory("/Game/Maps")
-    levels.new_level(map_path)
-    log("Created /Game/Maps/CairnReach.")
+    duplicated = unreal.EditorAssetLibrary.duplicate_asset(template, map_path)
+    if not duplicated:
+        fail(f"Could not duplicate {template} to {map_path}.")
+    levels.load_level(map_path)
+    log("Created CairnReach by duplicating the OpenWorld template. World Partition is already enabled.")
+
+
+def _first(value):
+    if isinstance(value, tuple):
+        return value[0]
+    return value
+
+
+def _class_name(namespace: str, name: str, variant: str):
+    class_name = unreal.MetaSoundFrontendClassName()
+    set_prop(class_name, ("namespace",), namespace)
+    set_prop(class_name, ("name",), name)
+    set_prop(class_name, ("variant",), variant)
+    return class_name
+
+
+def _add_metasound_node(builder, namespace: str, name: str, variant: str):
+    added = builder.add_node_by_class_name(_class_name(namespace, name, variant))
+    return _first(added)
+
+
+def _connect_audio(builder, node, output_name: str, destination) -> None:
+    output = _first(builder.find_node_output_by_name(node, output_name))
+    builder.connect_nodes(output, destination)
+
+
+def build_metasound(asset_name: str, folder: str, frequency: float, one_shot: bool) -> None:
+    path = f"{folder}/{asset_name}"
+    if unreal.EditorAssetLibrary.does_asset_exist(path):
+        log(f"{asset_name} already exists.")
+        return
+    subsystem = unreal.get_engine_subsystem(unreal.MetaSoundBuilderSubsystem)
+    if subsystem is None or not hasattr(subsystem, "create_source_builder"):
+        warn("MetaSoundBuilderSubsystem.create_source_builder is unavailable. Footstep assets were not created.")
+        return
+    if not unreal.EditorAssetLibrary.does_directory_exist(folder):
+        unreal.EditorAssetLibrary.make_directory(folder)
+    created = subsystem.create_source_builder(
+        unreal.Name(asset_name),
+        unreal.MetaSoundBuilderNodeOutputHandle(),
+        unreal.MetaSoundBuilderNodeInputHandle(),
+        [unreal.MetaSoundBuilderNodeInputHandle()],
+        unreal.MetaSoundOutputAudioFormat.MONO,
+        one_shot,
+    )
+    builder = _first(created)
+    audio_inputs = created[3] if isinstance(created, tuple) and len(created) > 3 else []
+    if not audio_inputs:
+        warn(f"{asset_name}: builder did not return an audio output. The graph is in Docs/MetaSounds_Audio.md.")
+        return
+    sine = _add_metasound_node(builder, "UE", "Sine", "Audio")
+    frequency_input = _first(builder.find_node_input_by_name(sine, "Frequency"))
+    if hasattr(builder, "set_node_input_default"):
+        try:
+            builder.set_node_input_default(frequency_input, float(frequency))
+        except Exception as exc:
+            warn(f"{asset_name}: frequency default was not set ({exc}).")
+    _connect_audio(builder, sine, "Audio", audio_inputs[0])
+    options = unreal.MetaSoundBuilderOptions()
+    set_prop(options, ("name",), unreal.Name(asset_name))
+    set_prop(options, ("b_force_unique_class_name", "force_unique_class_name"), False)
+    built = builder.build(None, options) if hasattr(builder, "build") else None
+    document = _first(built) if built is not None else None
+    if document is None:
+        warn(f"{asset_name}: MetaSound builder did not return an asset.")
+        return
+    source = document.get_path_name().split(".")[0]
+    if source != path and unreal.EditorAssetLibrary.does_asset_exist(source):
+        unreal.EditorAssetLibrary.rename_asset(source, path)
+    log(f"MetaSound {path} ({frequency:.0f} Hz, one_shot={one_shot}).")
+
+
+def create_audio() -> None:
+    footsteps = (
+        ("MS_Footstep_Gravel", 180.0),
+        ("MS_Footstep_WetMud", 90.0),
+        ("MS_Footstep_Grass", 140.0),
+        ("MS_Footstep_ShallowWater", 220.0),
+        ("MS_Footstep_Wood", 160.0),
+        ("MS_Footstep_Snow", 110.0),
+        ("MS_Footstep_Rock", 200.0),
+        ("MS_Footstep_Needles", 240.0),
+    )
+    try:
+        for name, frequency in footsteps:
+            build_metasound(name, "/Game/Audio/Footsteps", frequency, True)
+        for name, frequency in (
+            ("MS_Bed_Wind", 70.0),
+            ("MS_Bed_Water", 55.0),
+            ("MS_Bed_Birds", 880.0),
+            ("MS_Bed_Rain", 400.0),
+        ):
+            build_metasound(name, "/Game/Audio/Ambience", frequency, False)
+    except Exception as exc:
+        warn(
+            "MetaSound builder stopped early. The node-by-node graph is in Docs/MetaSounds_Audio.md. "
+            f"Error: {exc}"
+        )
 
 
 def main() -> None:
@@ -713,29 +811,38 @@ def main() -> None:
         fail(f"Height contract is {contract['width']}x{contract['height']}, expected 8129x2033.")
 
     asset_tools = unreal.AssetToolsHelpers.get_asset_tools()
-    open_map(asset_tools)
-    world = unreal.EditorLevelLibrary.get_editor_world()
-    enable_world_partition(world)
+    open_map()
+    world = editor_world()
     create_data_layers(asset_tools)
     create_hlod(asset_tools, world)
-
-    heights, width, height = read_heights_cm(root, contract)
-    landscape = import_landscape(contract, heights, width, height)
-    samples = thalweg_samples(heights, width, height, float(contract["scale_xy_cm"]))
-    place_water_zones(samples)
-    place_water_bodies(samples)
     create_physical_materials(asset_tools)
     mpc = create_mpc(asset_tools)
     rvt = create_rvt(asset_tools)
-    terrain = build_terrain_material(asset_tools, mpc, rvt)
+    terrain = build_terrain_material(asset_tools, mpc)
     build_foliage_material(asset_tools, mpc)
-    if landscape is not None:
-        set_prop(landscape, ("landscape_material",), terrain)
+    create_audio()
     place_post_process()
     place_atmosphere()
 
-    unreal.EditorLevelLibrary.save_current_level()
+    landscape = find_landscape()
+    if landscape is None:
+        warn(landscape_import_steps(root, contract))
+        save_current_level()
+        unreal.EditorAssetLibrary.save_directory("/Game/Art")
+        unreal.EditorAssetLibrary.save_directory("/Game/Audio")
+        unreal.EditorAssetLibrary.save_directory("/Game/Maps")
+        log("Materials are ready. Import the heightfield, then run the script again for water and the landscape material.")
+        return
+
+    configure_existing_landscape(landscape, terrain, rvt)
+    heights, width, height = read_heights_cm(root, contract)
+    samples = thalweg_samples(heights, width, height, float(contract["scale_xy_cm"]))
+    place_water_zones(samples)
+    place_water_bodies(samples)
+
+    save_current_level()
     unreal.EditorAssetLibrary.save_directory("/Game/Art")
+    unreal.EditorAssetLibrary.save_directory("/Game/Audio")
     unreal.EditorAssetLibrary.save_directory("/Game/Maps")
     log("Cairn Reach bootstrap finished.")
 

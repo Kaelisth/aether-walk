@@ -36,6 +36,7 @@ UMaterialExpressionCairnHexTiling::UMaterialExpressionCairnHexTiling()
 	AdditionalOutputs.Add(CairnOutput(TEXT("UV0"), CMOT_Float2));
 	AdditionalOutputs.Add(CairnOutput(TEXT("UV1"), CMOT_Float2));
 	AdditionalOutputs.Add(CairnOutput(TEXT("UV2"), CMOT_Float2));
+	RebuildOutputs();
 	Code = TEXT(
 		"float2 HexUV0, HexUV1, HexUV2;\n"
 		"float3 HexW;\n"
@@ -61,6 +62,7 @@ UMaterialExpressionCairnTriplanar::UMaterialExpressionCairnTriplanar()
 	AdditionalOutputs.Add(CairnOutput(TEXT("UVX"), CMOT_Float2));
 	AdditionalOutputs.Add(CairnOutput(TEXT("UVY"), CMOT_Float2));
 	AdditionalOutputs.Add(CairnOutput(TEXT("UVZ"), CMOT_Float2));
+	RebuildOutputs();
 	Code = TEXT(
 		"float2 Xuv, Yuv, Zuv;\n"
 		"float3 TriW;\n"
@@ -103,6 +105,7 @@ UMaterialExpressionCairnWetness::UMaterialExpressionCairnWetness()
 	Inputs.Add(CairnInput(TEXT("PuddleAmount")));
 	AdditionalOutputs.Add(CairnOutput(TEXT("RoughnessOut"), CMOT_Float1));
 	AdditionalOutputs.Add(CairnOutput(TEXT("Puddle"), CMOT_Float1));
+	RebuildOutputs();
 	Code = TEXT(
 		"float3 WetAlbedo;\n"
 		"float WetRough;\n"

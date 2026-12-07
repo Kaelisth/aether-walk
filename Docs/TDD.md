@@ -6,7 +6,9 @@
 
 `Cairn` 是唯一的 Runtime 模块，在 `Cairn.uproject` 里 `LoadingPhase` 为 `PostConfigInit`。
 
-`FCairnModule::StartupModule` 已经把项目的 `Shaders/` 映射到虚拟路径 `/Cairn`。`Shaders/CairnCommon.ush` 提供反照率钳制和哈希。六边形平铺、三平面、距离混合、湿润和风场在 Phase 2 作为独立 usf 加进来，由自定义材质表达式引用 `/Cairn/...`。
+`FCairnModule::StartupModule` 已经把项目的 `Shaders/` 映射到虚拟路径 `/Cairn`。`Shaders/CairnCommon.ush` 提供反照率钳制和哈希。六边形平铺、三平面、距离混合、湿润和风场是独立 ush，由自定义材质表达式引用 `/Cairn/...`。
+
+`M_CairnTerrain` 里三张走 `CairnHexTiling` 的 `TextureSample` 必须把 `MipValueMode` 设为 `Derivative`。`DDX` 和 `DDY` 接的是没有哈希偏移的 `UV * Tiling`。偏移后的 `UV0`/`UV1`/`UV2` 只进 Coordinates。用偏移 UV 的导数会在格子边界把 Mip 等级打爆，接缝会亮一圈。
 
 自定义 `UMaterialExpression` 放在 `Source/Cairn`。类本身参与反射；`Compile`、`GetCaption` 以及 `#include "MaterialCompiler.h"` 放在 `#if WITH_EDITOR` 里。`Cairn.Build.cs` 只在 `Target.bBuildEditor` 时依赖 `UnrealEd` 和 `MaterialEditor`。Game target 不链这些模块，Cook 不会因为编辑器模块报错。
 
@@ -38,6 +40,14 @@ python3 Tools/prepare_height.py --geotiff path/to/reach.tif
 GeoTIFF 需要 `rasterio`。脚本会把整幅图重采样到 8129×2033。长边不在 6–12 km 时会警告，因为一张大区域图直接压进这张网格会丢掉峡谷。
 
 导入时 Landscape 的世界包围盒应为 X `[0, 800000]` cm、Y `[0, 200000]` cm。+X 朝东（向海），+Y 朝北，+Z 朝上。海平面是 0 m。
+
+UE 5.5 的 Python 没有 `LandscapeEditorSubsystem.create_landscape`。高度图在编辑器里导入，分三步：
+
+1. Landscape 模式里选 **Import from File**，不要选 Create New。
+2. 文件用 `ContentSource/dem/cairn_reach.r16`。勾选 **Enable Edit Layers**。Section Size 127，Sections Per Component 2，组件数 32×8。缩放 X=Y=`98.4251968503937`，Z=`312.5`。不要翻转 Y。行 0 是南缘。
+3. Import 之后再跑 `Scripts/EditorPython/bootstrap_cairn.py`。第二次运行才把 `M_CairnTerrain`、`RVT_CairnTerrain` 和 Water Zone 接到这块地形上。
+
+地图本身从 `/Engine/Maps/Templates/OpenWorld` 复制，World Partition 跟着模板来，不要在 World Settings 上硬改开关。
 
 `DefaultEngine.ini` 里 `ULandscapeSettings.MaxNumberOfLayers` 是 16，`MaxComponents` 是 512，`SideResolutionLimit` 是 8192。32×8 个组件正好 256，上限放在 512，避免卡在默认的 256。
 
@@ -120,7 +130,7 @@ Water 插件在 5.5 里仍标着 Experimental，但它是本工程的水体路�
 
 ## 编辑器脚本还没写
 
-`Scripts/EditorPython/bootstrap_cairn.py` 属于 Phase 2。它要按上面的顺序创建 World Partition 地图、带编辑层的 Landscape、WaterZone、物理材质、`MPC_CairnWeather`、RVT 和主材质。在它落地之前，第一次打开工程会提示缺少 `/Game/Maps/CairnReach`。这是预期情况，不要把默认地图改回引擎模板来“修掉”这个提示。
+`Scripts/EditorPython/bootstrap_cairn.py` 从 OpenWorld 模板复制出 `/Game/Maps/CairnReach`，并创建材质、物理材质、`MPC_CairnWeather` 和脚步 MetaSound。高度图按上面的三步手工导入。关卡里已经有 Landscape 之后，再跑一次脚本，它会接上地形材质、RVT 和水体。
 
 ## 性能
 

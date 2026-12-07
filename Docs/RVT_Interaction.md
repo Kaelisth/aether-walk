@@ -1,6 +1,6 @@
 # RVT, footprints, and foliage contact
 
-The bootstrap creates `RVT_CairnTerrain` and a volume that covers the reach. These nodes are not created by the script. Build them on `M_CairnTerrain` and on a small writer material `M_CairnFootprint`.
+The bootstrap creates `RVT_CairnTerrain` and a volume that covers the reach. After a landscape is in the level, the script assigns that asset on the landscape and wires Base Color and Roughness into the Runtime Virtual Texture Output node. The output node has no virtual-texture property. The footprint writer below is still built by hand.
 
 `UCairnFootstepComponent` already traces the ground and plays the surface sound. It does not draw the print. The print is a mesh the material writes into the runtime virtual texture.
 
