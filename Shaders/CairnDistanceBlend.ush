@@ -1,0 +1,21 @@
+#ifndef CAIRN_DISTANCE_BLEND_USH
+#define CAIRN_DISTANCE_BLEND_USH 1
+
+// 0 at DistanceCm <= NearCm, 1 at DistanceCm >= FarCm.
+// Use it to swap a tiled micro albedo for a large world-space macro color.
+float CairnDistanceBlend(float DistanceCm, float NearCm, float FarCm)
+{
+	return smoothstep(NearCm, max(FarCm, NearCm + 1.0), DistanceCm);
+}
+
+float3 CairnApplyDistanceBlend(float3 NearColor, float3 FarColor, float DistanceCm, float NearCm, float FarCm)
+{
+	return lerp(NearColor, FarColor, CairnDistanceBlend(DistanceCm, NearCm, FarCm));
+}
+
+float CairnWorldDistanceCm(float3 WorldPosition, float3 CameraPosition)
+{
+	return distance(WorldPosition, CameraPosition);
+}
+
+#endif

@@ -1,0 +1,7 @@
+#include "/Cairn/CairnTriplanar.ush"
+
+void CairnTriplanar_USF(float3 WorldPosition, float3 WorldNormal, float Scale, float Sharpness,
+	out float2 UVX, out float2 UVY, out float2 UVZ, out float3 Weights)
+{
+	CairnTriplanar(WorldPosition, WorldNormal, Scale, Sharpness, UVX, UVY, UVZ, Weights);
+}

@@ -13,6 +13,7 @@ public class Cairn : ModuleRules
 			"Engine",
 			"InputCore",
 			"EnhancedInput",
+			"CinematicCamera",
 			"Projects",
 			"RenderCore",
 			"PhysicsCore"

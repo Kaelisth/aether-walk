@@ -1,0 +1,37 @@
+#ifndef CAIRN_WETNESS_USH
+#define CAIRN_WETNESS_USH 1
+
+#include "/Cairn/CairnCommon.ush"
+
+// Porosity darkens the albedo. Water lowers roughness. Puddles only sit on
+// surfaces that face up and read as locally low (Height01 near 0).
+void CairnWetness(
+	float3 Albedo,
+	float Roughness,
+	float3 WorldNormal,
+	float Height01,
+	float Porosity,
+	float Wetness,
+	float PuddleAmount,
+	out float3 OutAlbedo,
+	out float OutRoughness,
+	out float OutPuddle)
+{
+	const float Wet = saturate(Wetness);
+	const float Pores = saturate(Porosity);
+	const float3 Dry = CairnClampAlbedo3(Albedo, 0.0);
+	const float3 Dark = CairnClampAlbedo3(Dry * lerp(1.0, 0.42, Pores), 0.0);
+	const float3 Base = lerp(Dry, Dark, Wet);
+	const float Rough = lerp(saturate(Roughness), min(saturate(Roughness), 0.07), Wet);
+
+	const float Flat = saturate(WorldNormal.z * 8.0 - 6.5);
+	const float Basin = saturate(1.0 - saturate(Height01));
+	const float Puddle = saturate(Flat * Basin * saturate(PuddleAmount));
+
+	const float3 PuddleColor = float3(0.02, 0.025, 0.028);
+	OutAlbedo = lerp(Base, PuddleColor, Puddle);
+	OutRoughness = lerp(Rough, 0.02, Puddle);
+	OutPuddle = Puddle;
+}
+
+#endif

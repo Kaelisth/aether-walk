@@ -1,0 +1,52 @@
+#ifndef CAIRN_HEX_TILING_USH
+#define CAIRN_HEX_TILING_USH 1
+
+#include "/Cairn/CairnCommon.ush"
+
+// Triangular-lattice stochastic tiling.
+// Three virtual samples, weights sum to 1, and a per-cell hash shifts each UV
+// so the blend does not redraw the same tile edge.
+void CairnHexTile(float2 UV, float Tiling, out float2 UV0, out float2 UV1, out float2 UV2, out float3 Weights)
+{
+	const float Skew = 0.57735026919;
+	const float2 P = UV * max(Tiling, 1e-3);
+	const float2 Skewed = float2(P.x + Skew * P.y, P.y);
+	const float2 Cell = floor(Skewed);
+	const float2 F = Skewed - Cell;
+
+	float2 C0, C1, C2;
+	float W0, W1, W2;
+	if (F.x + F.y <= 1.0)
+	{
+		C0 = Cell;
+		C1 = Cell + float2(1.0, 0.0);
+		C2 = Cell + float2(0.0, 1.0);
+		W0 = 1.0 - F.x - F.y;
+		W1 = F.x;
+		W2 = F.y;
+	}
+	else
+	{
+		C0 = Cell + float2(1.0, 1.0);
+		C1 = Cell + float2(0.0, 1.0);
+		C2 = Cell + float2(1.0, 0.0);
+		W0 = F.x + F.y - 1.0;
+		W1 = 1.0 - F.x;
+		W2 = 1.0 - F.y;
+	}
+
+	float3 W = float3(W0, W1, W2);
+	W = W * W;
+	Weights = W / max(W.x + W.y + W.z, 1e-5);
+
+	UV0 = UV + (CairnHash22(C0) - 0.5);
+	UV1 = UV + (CairnHash22(C1) - 0.5);
+	UV2 = UV + (CairnHash22(C2) - 0.5);
+}
+
+float3 CairnHexBlend3(float3 A, float3 B, float3 C, float3 Weights)
+{
+	return A * Weights.x + B * Weights.y + C * Weights.z;
+}
+
+#endif

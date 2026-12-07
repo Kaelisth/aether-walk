@@ -1,0 +1,8 @@
+#include "/Cairn/CairnHexTiling.ush"
+
+// Included by materials that want the hex function from a .usf entry.
+// The material expression includes the .ush directly.
+void CairnHexTile_USF(float2 UV, float Tiling, out float2 UV0, out float2 UV1, out float2 UV2, out float3 Weights)
+{
+	CairnHexTile(UV, Tiling, UV0, UV1, UV2, Weights);
+}

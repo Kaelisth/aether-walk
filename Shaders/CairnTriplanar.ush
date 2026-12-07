@@ -1,0 +1,25 @@
+#ifndef CAIRN_TRIPLANAR_USH
+#define CAIRN_TRIPLANAR_USH 1
+
+// World-aligned triplanar UVs and blend weights.
+// Sharpness 1 is linear in |N|. 4 to 8 keeps the projection on the dominant axis
+// so vertical rock does not stretch the ground texture.
+void CairnTriplanar(float3 WorldPosition, float3 WorldNormal, float Scale, float Sharpness,
+	out float2 UVX, out float2 UVY, out float2 UVZ, out float3 Weights)
+{
+	const float3 P = WorldPosition * max(Scale, 1e-4);
+	UVX = P.zy;
+	UVY = P.xz;
+	UVZ = P.xy;
+
+	float3 N = abs(normalize(WorldNormal));
+	N = pow(max(N, float3(1e-4, 1e-4, 1e-4)), max(Sharpness, 1.0));
+	Weights = N / max(N.x + N.y + N.z, 1e-5);
+}
+
+float3 CairnTriplanarBlend(float3 X, float3 Y, float3 Z, float3 Weights)
+{
+	return X * Weights.x + Y * Weights.y + Z * Weights.z;
+}
+
+#endif

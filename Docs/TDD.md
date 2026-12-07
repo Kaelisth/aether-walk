@@ -39,7 +39,7 @@ GeoTIFF 需要 `rasterio`。脚本会把整幅图重采样到 8129×2033。长�
 
 导入时 Landscape 的世界包围盒应为 X `[0, 800000]` cm、Y `[0, 200000]` cm。+X 朝东（向海），+Y 朝北，+Z 朝上。海平面是 0 m。
 
-`DefaultEngine.ini` 里 `ULandscapeSettings.MaxNumberOfLayers` 是 16，`SideResolutionLimit` 是 8192，避免限制模式把这张图拒掉。
+`DefaultEngine.ini` 里 `ULandscapeSettings.MaxNumberOfLayers` 是 16，`MaxComponents` 是 512，`SideResolutionLimit` 是 8192。32×8 个组件正好 256，上限放在 512，避免卡在默认的 256。
 
 ## 水体前置
 

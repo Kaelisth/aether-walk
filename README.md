@@ -2,7 +2,7 @@
 
 Cairn（雾岭）是一条 8 公里的峡湾步行。从冰斗、融水溪、玄武岩峡谷、草甸，走到海岸。没有战斗，没有 HUD。
 
-这一版是工程底座：规则、UE 5.5 工程、渲染配置、地形高度图，以及下载 CC0 素材的脚本。角色、天气、摄影模式、着色器功能和编辑器里的一键建图还没有写。设计合同在 `Docs/TDD.md`，画面标准在 `Docs/ArtBible.md`。
+工程里已经有第一人称行走、天气、摄影模式、地形和树干材质，以及编辑器里的一键建图脚本。设计合同在 `Docs/TDD.md`，画面标准在 `Docs/ArtBible.md`。PCG 和脚印的手工连线在 `Docs/PCG_CairnReach.md` 与 `Docs/RVT_Interaction.md`。
 
 ## 环境
 
@@ -21,9 +21,17 @@ Engine\Build\BatchFiles\Build.bat CairnEditor Win64 Development -Project="<本�
 ```
 
 3. 编译的是 **CairnEditor 目标**。游戏模块只有 `Cairn`，没有第二个编辑器模块。
-4. 第一次打开会提示缺少 `/Game/Maps/CairnReach`。地图要等下一阶段的编辑器脚本创建。先不要改默认地图。
+4. 编译完成后，在编辑器里执行 `Scripts/EditorPython/bootstrap_cairn.py`。它会创建 `/Game/Maps/CairnReach`。第一次打开如果地图还不存在，先跑这个脚本，不要改默认地图。
 
 Linux 编辑器对应的命令是 `Engine/Build/BatchFiles/Linux/Build.sh CairnEditor Linux Development -Project="<本仓库>/Cairn.uproject" -WaitMutex`。
+
+编译之后在编辑器里运行 `Scripts/EditorPython/bootstrap_cairn.py`，或：
+
+```
+UnrealEditor-Cmd.exe Cairn.uproject -ExecutePythonScript="<本仓库>/Scripts/EditorPython/bootstrap_cairn.py"
+```
+
+行走是 WASD，按住 Shift 赶路，P 打开摄影模式。头顶晃动用控制台 `cairn.HeadBob 0` 关掉。天气用 `Cairn.SetWeather ValleyFog`，时间用 `Cairn.SetTime 8`，湿润用 `Cairn.Wetness 0.4`。自动化测试过滤器是 `Cairn.`。
 
 ## 本机工具
 

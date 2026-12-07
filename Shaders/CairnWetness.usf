@@ -1,0 +1,16 @@
+#include "/Cairn/CairnWetness.ush"
+
+void CairnWetness_USF(
+	float3 Albedo,
+	float Roughness,
+	float3 WorldNormal,
+	float Height01,
+	float Porosity,
+	float Wetness,
+	float PuddleAmount,
+	out float3 OutAlbedo,
+	out float OutRoughness,
+	out float OutPuddle)
+{
+	CairnWetness(Albedo, Roughness, WorldNormal, Height01, Porosity, Wetness, PuddleAmount, OutAlbedo, OutRoughness, OutPuddle);
+}

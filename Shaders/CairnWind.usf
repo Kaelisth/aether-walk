@@ -1,0 +1,6 @@
+#include "/Cairn/CairnWind.ush"
+
+float3 CairnWindOffset_USF(float3 WorldPosition, float3 ObjectPosition, float Height01, float Strength, float Gust, float TimeSeconds)
+{
+	return CairnWindOffset(WorldPosition, ObjectPosition, Height01, Strength, Gust, TimeSeconds);
+}

@@ -1,0 +1,6 @@
+#include "/Cairn/CairnDistanceBlend.ush"
+
+float3 CairnApplyDistanceBlend_USF(float3 NearColor, float3 FarColor, float DistanceCm, float NearCm, float FarCm)
+{
+	return CairnApplyDistanceBlend(NearColor, FarColor, DistanceCm, NearCm, FarCm);
+}
