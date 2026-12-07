@@ -1,0 +1,2901 @@
+{
+  "resolution": "4k",
+  "assets": [
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/forrest_ground_01",
+      "id": "forrest_ground_01",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_ForestFloor",
+      "note": "Poly Haven spells the slug forrest.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forrest_ground_01/forrest_ground_01_diff_4k.png",
+          "bytes": 102458993,
+          "md5": "461ee9fc5d12681a9988799a7eb2be31",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forrest_ground_01/forrest_ground_01_nor_gl_4k.png",
+          "bytes": 105711162,
+          "md5": "c346dd69ac1bd7873c6f54bacf4ec9a1",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forrest_ground_01/forrest_ground_01_rough_4k.png",
+          "bytes": 28600996,
+          "md5": "95ace173b2edf49786f8c2bf301c817c",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forrest_ground_01/forrest_ground_01_ao_4k.png",
+          "bytes": 38468623,
+          "md5": "97832f43e42d223ea8784cf88489ec5c",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forrest_ground_01/forrest_ground_01_disp_4k.png",
+          "bytes": 30662979,
+          "md5": "7afe6147ca3d58ca1549f93c88f8272b",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/forest_ground_04",
+      "id": "forest_ground_04",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_NeedleDuff",
+      "note": "Pine-forest collection.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_ground_04/forest_ground_04_diff_4k.png",
+          "bytes": 34352704,
+          "md5": "8ef79e766dcaed16fafdf6676ede9a5a",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_ground_04/forest_ground_04_nor_gl_4k.png",
+          "bytes": 37822518,
+          "md5": "0dbcfa2a379e0b10dbc01151099764b2",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_ground_04/forest_ground_04_rough_4k.png",
+          "bytes": 9552055,
+          "md5": "44ded6d079237fd8782c50057f5928b7",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_ground_04/forest_ground_04_ao_4k.png",
+          "bytes": 14941770,
+          "md5": "7beaf26750b2740e86800cc8db58904a",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_ground_04/forest_ground_04_disp_4k.png",
+          "bytes": 20789218,
+          "md5": "17fe418956c73e204cb162c2686c4466",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/forest_leaves_04",
+      "id": "forest_leaves_04",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_LeafLitter",
+      "note": "Pine-forest collection.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_leaves_04/forest_leaves_04_diff_4k.png",
+          "bytes": 91492189,
+          "md5": "feac450002eed2c3e0a6b20105a4ef53",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_leaves_04/forest_leaves_04_nor_gl_4k.png",
+          "bytes": 94929182,
+          "md5": "960de536f0a5d774a4817c0b078bb3fc",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_leaves_04/forest_leaves_04_rough_4k.png",
+          "bytes": 30151213,
+          "md5": "45cb9430da5799b1b0df48ea6d12ed7f",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_leaves_04/forest_leaves_04_ao_4k.png",
+          "bytes": 39005740,
+          "md5": "9ebe2fb561f4d7db16755cb7a2ea5363",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/forest_leaves_04/forest_leaves_04_disp_4k.png",
+          "bytes": 25135067,
+          "md5": "4047ce2d0a254998bdf307182f0a384e",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/pine_bark",
+      "id": "pine_bark",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_PineBark",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/pine_bark/pine_bark_diff_4k.png",
+          "bytes": 87410044,
+          "md5": "d4b39daf8ab9b29fbb1b45706d455137",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/pine_bark/pine_bark_nor_gl_4k.png",
+          "bytes": 93402266,
+          "md5": "3fa861ff0a1fba53a731793f3075f47e",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/pine_bark/pine_bark_rough_4k.png",
+          "bytes": 38845176,
+          "md5": "5d3e083e1c91511f4c63072f2f9f5980",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/pine_bark/pine_bark_ao_4k.png",
+          "bytes": 28036589,
+          "md5": "05fec4ac6e162200c3ee590718ee5089",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/pine_bark/pine_bark_disp_4k.png",
+          "bytes": 24297286,
+          "md5": "c41bd3ce0c10acef771c6d1fe88e3926",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rocky_trail",
+      "id": "rocky_trail",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_Trail",
+      "note": "Pine-forest collection.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocky_trail/rocky_trail_diff_4k.png",
+          "bytes": 105402677,
+          "md5": "c3e83aefb4415bb35ebff2d1c41a4a22",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocky_trail/rocky_trail_nor_gl_4k.png",
+          "bytes": 111341163,
+          "md5": "298e344d00a551ab9dfaa54db99c1ce9",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocky_trail/rocky_trail_rough_4k.png",
+          "bytes": 29166541,
+          "md5": "25b7ca032279a809d99f8f3f86e75506",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocky_trail/rocky_trail_ao_4k.png",
+          "bytes": 15876996,
+          "md5": "cd142c798900be2c3fada3e44e8a5021",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocky_trail/rocky_trail_disp_4k.png",
+          "bytes": 24716897,
+          "md5": "747c8f66fa711e3570c8bf79b5da267d",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/snow_02",
+      "id": "snow_02",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_Snow",
+      "note": "Natural snow, not a road.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/snow_02/snow_02_diff_4k.png",
+          "bytes": 19466528,
+          "md5": "632de7b81f5e2ac74e71387581218b88",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/snow_02/snow_02_nor_gl_4k.png",
+          "bytes": 34244190,
+          "md5": "387669c7823cd31ba07623b8a8883eb1",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/snow_02/snow_02_rough_4k.png",
+          "bytes": 6132467,
+          "md5": "86e569e295f7a2ae96f74f0884179324",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/snow_02/snow_02_ao_4k.png",
+          "bytes": 10049893,
+          "md5": "89273831bcfe1bb84615da32c49de2b6",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/snow_02/snow_02_disp_4k.png",
+          "bytes": 27710127,
+          "md5": "7bd72e70e2f4a6f8acc49cbfaf3021e8",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/ganges_river_pebbles",
+      "id": "ganges_river_pebbles",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_Pebbles",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/ganges_river_pebbles/ganges_river_pebbles_diff_4k.png",
+          "bytes": 101748983,
+          "md5": "25a6cb172023f7ee04fc65fa6c116db2",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/ganges_river_pebbles/ganges_river_pebbles_nor_gl_4k.png",
+          "bytes": 107995841,
+          "md5": "527b05c1e1f837074c2eee0790f57830",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/ganges_river_pebbles/ganges_river_pebbles_rough_4k.png",
+          "bytes": 27705862,
+          "md5": "10597199ecc8cf93b625b00816bdb13e",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/ganges_river_pebbles/ganges_river_pebbles_ao_4k.png",
+          "bytes": 19803953,
+          "md5": "3f9f8906f0e5692c57477f9ca52a3143",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/ganges_river_pebbles/ganges_river_pebbles_disp_4k.png",
+          "bytes": 24333889,
+          "md5": "b7a23533be2aa7f32c85d178a18e0c72",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/dry_river_pebbles",
+      "id": "dry_river_pebbles",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_DryPebbles",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_river_pebbles/dry_river_pebbles_diff_4k.png",
+          "bytes": 101376216,
+          "md5": "5ce3c6ff578ddfa22cf35e2a281ff700",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_river_pebbles/dry_river_pebbles_nor_gl_4k.png",
+          "bytes": 103999823,
+          "md5": "5a85d155766af7f72d8f2b90529e1e93",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_river_pebbles/dry_river_pebbles_rough_4k.png",
+          "bytes": 28509134,
+          "md5": "d017cd411d5e8732a30d4af5fe9b0d7d",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_river_pebbles/dry_river_pebbles_ao_4k.png",
+          "bytes": 13605586,
+          "md5": "39da838c70ac294bf77c836aac4ed3fc",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_river_pebbles/dry_river_pebbles_disp_4k.png",
+          "bytes": 22449623,
+          "md5": "b9de9baa5f2f217ddf90a0aa69d97ba3",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/river_small_rocks",
+      "id": "river_small_rocks",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_Cobble",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/river_small_rocks/river_small_rocks_diff_4k.png",
+          "bytes": 30772541,
+          "md5": "aac9be17a51edba14527da087ef0bdb1",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/river_small_rocks/river_small_rocks_nor_gl_4k.png",
+          "bytes": 35770891,
+          "md5": "a3186bd9bd775d12b28de0311db22a49",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/river_small_rocks/river_small_rocks_rough_4k.png",
+          "bytes": 9709154,
+          "md5": "b940cefbcd65263ed839b2e2ee073ab3",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/river_small_rocks/river_small_rocks_ao_4k.png",
+          "bytes": 13633388,
+          "md5": "1b3629ba249bab6075f8573fb1f84fce",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/river_small_rocks/river_small_rocks_disp_4k.png",
+          "bytes": 26701238,
+          "md5": "a0bfcba70d930211420b3bb99515dc4e",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/brown_mud_02",
+      "id": "brown_mud_02",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_Silt",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_02/brown_mud_02_diff_4k.png",
+          "bytes": 29030550,
+          "md5": "8bdda008596313707c932c3f9ed8b79b",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_02/brown_mud_02_nor_gl_4k.png",
+          "bytes": 30366586,
+          "md5": "4bff7829745cf696988d05b1b52e8db1",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_02/brown_mud_02_rough_4k.png",
+          "bytes": 7972150,
+          "md5": "6b8a09d7ab433a405a9008196d707670",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_02/brown_mud_02_ao_4k.png",
+          "bytes": 11370982,
+          "md5": "75ba9e230f3bc00be68651e65fe60aa4",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_02/brown_mud_02_disp_4k.png",
+          "bytes": 4347519,
+          "md5": "16a25f2d28c9a5d7774e5bc37bffb506",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/gravel_ground_01",
+      "id": "gravel_ground_01",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_Outwash",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/gravel_ground_01/gravel_ground_01_diff_4k.png",
+          "bytes": 37477384,
+          "md5": "15e5895157ba1959bcc48ce4f1755f64",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/gravel_ground_01/gravel_ground_01_nor_gl_4k.png",
+          "bytes": 36555878,
+          "md5": "077e76c573aa53a6313c4a474f4aebc4",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/gravel_ground_01/gravel_ground_01_rough_4k.png",
+          "bytes": 9203840,
+          "md5": "8a563aab59ebeec7bae493f2b978ee5f",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/gravel_ground_01/gravel_ground_01_ao_4k.png",
+          "bytes": 10802225,
+          "md5": "c54c3866acabb13d0e0b951217c89d4a",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/gravel_ground_01/gravel_ground_01_disp_4k.png",
+          "bytes": 30831076,
+          "md5": "4b0122e0d49f77c1d1e9257e9b5bedfc",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/mossy_rock",
+      "id": "mossy_rock",
+      "kind": "texture",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Terrain/canyon/T_Canyon_MossRock",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/mossy_rock/mossy_rock_diff_4k.png",
+          "bytes": 34686323,
+          "md5": "2b91854d00408b01d7fc76e700502421",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/mossy_rock/mossy_rock_nor_gl_4k.png",
+          "bytes": 35638067,
+          "md5": "4084de0d24e79ab5fecabe294b6a7e74",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/mossy_rock/mossy_rock_rough_4k.png",
+          "bytes": 11680083,
+          "md5": "56139d4238d83e322dc5729418ebff7a",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/mossy_rock/mossy_rock_ao_4k.png",
+          "bytes": 15629456,
+          "md5": "ff93ce03f10ee64f2c3e4596bd6e1477",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/mossy_rock/mossy_rock_disp_4k.png",
+          "bytes": 24067253,
+          "md5": "eb774d94fbc38a0e077a91abd801a798",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/lichen_rock",
+      "id": "lichen_rock",
+      "kind": "texture",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Terrain/canyon/T_Canyon_Lichen",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/lichen_rock/lichen_rock_diff_4k.png",
+          "bytes": 90201027,
+          "md5": "d8e88ca47f921afd25fe13a3ac64f720",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/lichen_rock/lichen_rock_nor_gl_4k.png",
+          "bytes": 92604579,
+          "md5": "597b96b31c194570c2c974ac65e13003",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/lichen_rock/lichen_rock_rough_4k.png",
+          "bytes": 38401392,
+          "md5": "243b298f30ff479f0212911c005463aa",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/lichen_rock/lichen_rock_ao_4k.png",
+          "bytes": 39398562,
+          "md5": "ebecb95f09d63892207d51ed997552c5",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/lichen_rock/lichen_rock_disp_4k.png",
+          "bytes": 29703937,
+          "md5": "bec35c43bc980f31a4d27a8fa2f8dee8",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rock_face_03",
+      "id": "rock_face_03",
+      "kind": "texture",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Terrain/canyon/T_Canyon_Face",
+      "note": "Verdant trail collection.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rock_face_03/rock_face_03_diff_4k.png",
+          "bytes": 90915846,
+          "md5": "155b364af2360cefcdc37a1063d135c5",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rock_face_03/rock_face_03_nor_gl_4k.png",
+          "bytes": 90742764,
+          "md5": "04ea5ce2c309c9a84ee8918eaed6ea1d",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rock_face_03/rock_face_03_rough_4k.png",
+          "bytes": 29718284,
+          "md5": "b3562b4ff9f1aea984f162bf479e921a",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rock_face_03/rock_face_03_ao_4k.png",
+          "bytes": 29210262,
+          "md5": "a04683366320d27bfa88b4787729ae04",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rock_face_03/rock_face_03_disp_4k.png",
+          "bytes": 21772279,
+          "md5": "95aee779596494f8cf578575530314ed",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/dark_rock",
+      "id": "dark_rock",
+      "kind": "texture",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Terrain/canyon/T_Canyon_DarkRock",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dark_rock/dark_rock_diff_4k.png",
+          "bytes": 94658158,
+          "md5": "b02eacf764b819007c25b11a65678288",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dark_rock/dark_rock_nor_gl_4k.png",
+          "bytes": 100069575,
+          "md5": "0c71d2665ff618656494bbe3b9e8a33a",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dark_rock/dark_rock_rough_4k.png",
+          "bytes": 28857660,
+          "md5": "59b14d86b89e6cc991125cfec5ee9155",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dark_rock/dark_rock_ao_4k.png",
+          "bytes": 11610865,
+          "md5": "2d023552bb1a1a8cb2f01364bbdf837b",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dark_rock/dark_rock_disp_4k.png",
+          "bytes": 19710931,
+          "md5": "b002308fe1bd7d18de9eb15b58293326",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rocks_ground_01",
+      "id": "rocks_ground_01",
+      "kind": "texture",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Terrain/canyon/T_Canyon_Talus",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocks_ground_01/rocks_ground_01_diff_4k.png",
+          "bytes": 29311396,
+          "md5": "f5df5daec21afe3e45658cc16fb09bbc",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocks_ground_01/rocks_ground_01_nor_gl_4k.png",
+          "bytes": 36055408,
+          "md5": "a377f0034d7e8c4ad19a112500b7dfc7",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocks_ground_01/rocks_ground_01_rough_4k.png",
+          "bytes": 8807073,
+          "md5": "3a53bd7a30ea5b2af714146ad7e11cb6",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocks_ground_01/rocks_ground_01_ao_4k.png",
+          "bytes": 10916346,
+          "md5": "ebbee177dc0e2e50bfa9731dab92596c",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rocks_ground_01/rocks_ground_01_disp_4k.png",
+          "bytes": 27524659,
+          "md5": "7878a66f734f8406cab91b8af1a75fe1",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/grass_ground",
+      "id": "grass_ground",
+      "kind": "texture",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Terrain/meadow/T_Meadow_Grass",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_diff_4k.png",
+          "bytes": 92110422,
+          "md5": "e1f6319a67008511c6fff35367682a88",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_nor_gl_4k.png",
+          "bytes": 98027620,
+          "md5": "56c8ed847da9c83890904c4f202038d4",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_rough_4k.png",
+          "bytes": 27661781,
+          "md5": "218afc3da11e8f44d627304273097c0a",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_ao_4k.png",
+          "bytes": 31791319,
+          "md5": "1acd1fbd64de084e1ef7cea9f0d4d70a",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_disp_4k.png",
+          "bytes": 28608106,
+          "md5": "c31c11b0801d24f6380257cc81e9088a",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/withered_grass",
+      "id": "withered_grass",
+      "kind": "texture",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Terrain/meadow/T_Meadow_Withered",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/withered_grass/withered_grass_diff_4k.png",
+          "bytes": 94988424,
+          "md5": "af8839b15bc34fd4327d5ca06cbcaf44",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/withered_grass/withered_grass_nor_gl_4k.png",
+          "bytes": 97377659,
+          "md5": "5f3184e0be28349d9df788b4c2287be3",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/withered_grass/withered_grass_rough_4k.png",
+          "bytes": 41887484,
+          "md5": "5ac722ff7ac217bd28deb92eb5048c75",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/withered_grass/withered_grass_ao_4k.png",
+          "bytes": 30278453,
+          "md5": "7b184e81a99fa8ed201c7bf9d79ed309",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/withered_grass/withered_grass_disp_4k.png",
+          "bytes": 27779703,
+          "md5": "60e11db37a039fa7f6f425fff6aa3181",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/dry_ground_01",
+      "id": "dry_ground_01",
+      "kind": "texture",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Terrain/meadow/T_Meadow_DryGround",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_ground_01/dry_ground_01_diff_4k.png",
+          "bytes": 106743104,
+          "md5": "cf1fb276ed7910e41e0b1b53e9eb73f8",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_ground_01/dry_ground_01_nor_gl_4k.png",
+          "bytes": 104462360,
+          "md5": "e4399e03a716b6a44d5dbb7c3bff52b0",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_ground_01/dry_ground_01_rough_4k.png",
+          "bytes": 36859859,
+          "md5": "8729e30f957a35fb67db712bfccf6d46",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_ground_01/dry_ground_01_ao_4k.png",
+          "bytes": 38034576,
+          "md5": "9006768bca6ece4c742c0893cdff26ae",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/dry_ground_01/dry_ground_01_disp_4k.png",
+          "bytes": 27752719,
+          "md5": "7d2a0df2838f9359bfa79a414d60b49c",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/aerial_grass_rock",
+      "id": "aerial_grass_rock",
+      "kind": "texture",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Terrain/meadow/T_Meadow_GrassRock",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/aerial_grass_rock/aerial_grass_rock_diff_4k.png",
+          "bytes": 98214149,
+          "md5": "9a25a2042860883b50eb063b54a52191",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/aerial_grass_rock/aerial_grass_rock_nor_gl_4k.png",
+          "bytes": 102797112,
+          "md5": "d78f7fe235a324d9017c75f077b2b4ca",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/aerial_grass_rock/aerial_grass_rock_rough_4k.png",
+          "bytes": 34923634,
+          "md5": "6f35ed65acb136c6117a017a894aa9ad",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/aerial_grass_rock/aerial_grass_rock_ao_4k.png",
+          "bytes": 38466676,
+          "md5": "38b591df6580bfe0f27031e2db6909cc",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/aerial_grass_rock/aerial_grass_rock_disp_4k.png",
+          "bytes": 28134986,
+          "md5": "6967126021cf0fd6a6c990bc807eae0f",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/coast_sand_rocks_02",
+      "id": "coast_sand_rocks_02",
+      "kind": "texture",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Terrain/coast/T_Coast_SandRock",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_rocks_02/coast_sand_rocks_02_diff_4k.png",
+          "bytes": 20985798,
+          "md5": "2a53ee2ca1ee9861f9a1c2669dadf64a",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_rocks_02/coast_sand_rocks_02_nor_gl_4k.png",
+          "bytes": 34420711,
+          "md5": "23a9a856c2e49b280d9d8f752be4a9c4",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_rocks_02/coast_sand_rocks_02_rough_4k.png",
+          "bytes": 7447827,
+          "md5": "9fb8ca2ab451d5e09b1e53ffc6c509ad",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_rocks_02/coast_sand_rocks_02_ao_4k.png",
+          "bytes": 16430804,
+          "md5": "b2e103a0506fa5c8fa4719a424b3a8f6",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_rocks_02/coast_sand_rocks_02_disp_4k.png",
+          "bytes": 32426930,
+          "md5": "6512bd9220a71430a19fb2e22f19e463",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/coast_sand_01",
+      "id": "coast_sand_01",
+      "kind": "texture",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Terrain/coast/T_Coast_Sand",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_01/coast_sand_01_diff_4k.png",
+          "bytes": 24754419,
+          "md5": "9c93e008a0194e7c7900e33bbd92374d",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_01/coast_sand_01_nor_gl_4k.png",
+          "bytes": 34813816,
+          "md5": "e8fb1b544d41abbfd6765b5e404dcc3a",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_01/coast_sand_01_rough_4k.png",
+          "bytes": 4946713,
+          "md5": "589526f474b4b935e36d612c2bf4d437",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_01/coast_sand_01_ao_4k.png",
+          "bytes": 15475882,
+          "md5": "596b913f786448f08db5464873ee6405",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/coast_sand_01/coast_sand_01_disp_4k.png",
+          "bytes": 32659358,
+          "md5": "177e1071e73e01f5800514970a2bc0fc",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/low_tide_rocks",
+      "id": "low_tide_rocks",
+      "kind": "texture",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Terrain/coast/T_Coast_LowTide",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/low_tide_rocks/low_tide_rocks_diff_4k.png",
+          "bytes": 90701843,
+          "md5": "655d54c840a1f5896af1df5273045480",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/low_tide_rocks/low_tide_rocks_nor_gl_4k.png",
+          "bytes": 96180286,
+          "md5": "8b013fb180e13a2760dc2e7c4f13e459",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/low_tide_rocks/low_tide_rocks_rough_4k.png",
+          "bytes": 30269817,
+          "md5": "121c730eb2d5b0952aa3fe0f0805c4e8",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/low_tide_rocks/low_tide_rocks_ao_4k.png",
+          "bytes": 30067270,
+          "md5": "c29930ecb49379184d6bf4c5d1f73fcb",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/low_tide_rocks/low_tide_rocks_disp_4k.png",
+          "bytes": 25883145,
+          "md5": "c9316c968a6c7f91af8f237fc9191433",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/cliff_side",
+      "id": "cliff_side",
+      "kind": "texture",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Terrain/coast/T_Coast_Cliff",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/cliff_side/cliff_side_diff_4k.png",
+          "bytes": 88182861,
+          "md5": "db14d86a2e27a5b800508f00fe55563b",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/cliff_side/cliff_side_nor_gl_4k.png",
+          "bytes": 87675278,
+          "md5": "c20fc7c513aeb604de0a05e007b3b05b",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/cliff_side/cliff_side_rough_4k.png",
+          "bytes": 27816810,
+          "md5": "45b56498ba99c91b31b246aa50364181",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/cliff_side/cliff_side_ao_4k.png",
+          "bytes": 23238738,
+          "md5": "2b269e145f2ed203d222a657ec8666d9",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/cliff_side/cliff_side_disp_4k.png",
+          "bytes": 18074269,
+          "md5": "369a4b92644887de409855b51ab74f63",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/damp_beach_sand",
+      "id": "damp_beach_sand",
+      "kind": "texture",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Terrain/coast/T_Coast_WetSand",
+      "note": "",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/damp_beach_sand/damp_beach_sand_diff_4k.png",
+          "bytes": 91051988,
+          "md5": "475d4f833258ffed5cec0bdd0a5c1637",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/damp_beach_sand/damp_beach_sand_nor_gl_4k.png",
+          "bytes": 91143076,
+          "md5": "4f937bf282be3fed9d9599f315505e9b",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/damp_beach_sand/damp_beach_sand_rough_4k.png",
+          "bytes": 30185957,
+          "md5": "a4fc2fbacb3d6420a0d7522e76c16141",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/damp_beach_sand/damp_beach_sand_ao_4k.png",
+          "bytes": 31668766,
+          "md5": "4e259d3bb0756b2c90e72636277f6b4d",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/damp_beach_sand/damp_beach_sand_disp_4k.png",
+          "bytes": 25070775,
+          "md5": "6ddd4d0152289dd88bb7c5e3e7302b84",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/weathered_planks",
+      "id": "weathered_planks",
+      "kind": "texture",
+      "biome": "shared",
+      "ue_path": "/Game/Art/Terrain/shared/T_Wood_WeatheredPlanks",
+      "note": "Footbridge deck.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/weathered_planks/weathered_planks_diff_4k.png",
+          "bytes": 83244742,
+          "md5": "af5764f49b8ad2658a66666225dd0a2d",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/weathered_planks/weathered_planks_nor_gl_4k.png",
+          "bytes": 90159073,
+          "md5": "db3fcd99abd034c315642410eb18a19b",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/weathered_planks/weathered_planks_rough_4k.png",
+          "bytes": 34198687,
+          "md5": "b59f2ce61b5c8a5a1ec23c43c3cbfcb4",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/weathered_planks/weathered_planks_ao_4k.png",
+          "bytes": 27089792,
+          "md5": "60bda9d9f4fcee23f31878c7923a75e5",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/weathered_planks/weathered_planks_disp_4k.png",
+          "bytes": 21689172,
+          "md5": "cb3a24e1a0863d11694dd25ce023c3f5",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/wood_floor_deck",
+      "id": "wood_floor_deck",
+      "kind": "texture",
+      "biome": "shared",
+      "ue_path": "/Game/Art/Terrain/shared/T_Wood_Deck",
+      "note": "Second wood physical material.",
+      "files": [
+        {
+          "role": "Diffuse",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/wood_floor_deck/wood_floor_deck_diff_4k.png",
+          "bytes": 89673781,
+          "md5": "55d947c2ea1ee289bdce848f8c242841",
+          "format": "png"
+        },
+        {
+          "role": "nor_gl",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/wood_floor_deck/wood_floor_deck_nor_gl_4k.png",
+          "bytes": 86910077,
+          "md5": "899d148ee650c641374d79e4985d6900",
+          "format": "png"
+        },
+        {
+          "role": "Rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/wood_floor_deck/wood_floor_deck_rough_4k.png",
+          "bytes": 40615351,
+          "md5": "0d25b7348daa8479d3783546f2b3e746",
+          "format": "png"
+        },
+        {
+          "role": "AO",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/wood_floor_deck/wood_floor_deck_ao_4k.png",
+          "bytes": 28006718,
+          "md5": "2fd5ac416ade4656db4c450d0641529f",
+          "format": "png"
+        },
+        {
+          "role": "Displacement",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/wood_floor_deck/wood_floor_deck_disp_4k.png",
+          "bytes": 23352157,
+          "md5": "3c3dbf013d6bbd80e58be38a14ef3fd2",
+          "format": "png"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/pine_tree_01",
+      "id": "pine_tree_01",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Pine_01",
+      "note": "Masked twigs: test Nanite foliage before enabling it on the whole mesh.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "pine_tree_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/pine_tree_01/pine_tree_01_4k.gltf",
+          "bytes": 30596,
+          "md5": "4b12c1614d6a1134f68e671b96ad189b"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_bark_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_bark_nor_gl_4k.jpg",
+          "bytes": 10052192,
+          "md5": "ec5566f44be52dcfe439a781f5f8f077"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_bark_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_bark_diff_4k.jpg",
+          "bytes": 8114102,
+          "md5": "68011b284f73f153c65884d39cf42adb"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_bark_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_bark_arm_4k.jpg",
+          "bytes": 9499989,
+          "md5": "b713cffa1227391c35a40de58136dbe3"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_trunk_a_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_trunk_a_nor_gl_4k.jpg",
+          "bytes": 12315722,
+          "md5": "9aaad315fdb66067286becfdabc88e9a"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_trunk_a_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_trunk_a_diff_4k.jpg",
+          "bytes": 11028102,
+          "md5": "0b69e3e47fcd8690b7d0a691401433a5"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_trunk_a_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_trunk_a_arm_4k.jpg",
+          "bytes": 10852473,
+          "md5": "f0c2fe30cfe707ea5ba451ff9d506b20"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_twig_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_twig_nor_gl_4k.jpg",
+          "bytes": 10517250,
+          "md5": "8fac3581155440c84c07df58fd923677"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_twig_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_twig_diff_4k.jpg",
+          "bytes": 5052372,
+          "md5": "3737fc64698acd22af0edc2f8314eb58"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_twig_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_twig_arm_4k.jpg",
+          "bytes": 4799415,
+          "md5": "52f559fa614a0a0e48abdd0c52c154ee"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_trunk_b_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_trunk_b_nor_gl_4k.jpg",
+          "bytes": 10805633,
+          "md5": "ea271359e83b6f600192d4ac4d2c4b7c"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_trunk_b_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_trunk_b_diff_4k.jpg",
+          "bytes": 8864514,
+          "md5": "7a31279d2fcd045b1706f3f78f1a6249"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_tree_01_trunk_b_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_tree_01/pine_tree_01_trunk_b_arm_4k.jpg",
+          "bytes": 9542766,
+          "md5": "0d8a58c0771e416979cff620668a09a2"
+        },
+        {
+          "role": "include",
+          "relative": "pine_tree_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_tree_01/pine_tree_01.bin",
+          "bytes": 948849556,
+          "md5": "3079e56cc48c57d8ba530d005e86bae6"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/fir_tree_01",
+      "id": "fir_tree_01",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Fir_01",
+      "note": "Masked twigs: same Nanite caution as the pine.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "fir_tree_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/fir_tree_01/fir_tree_01_4k.gltf",
+          "bytes": 30279,
+          "md5": "946587261880e61e76461b2d5c2b57c4"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_bark_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_bark_nor_gl_4k.jpg",
+          "bytes": 12003406,
+          "md5": "0808cb1e2d4149f7f8bed5691589c74c"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_bark_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_bark_diff_4k.jpg",
+          "bytes": 8557824,
+          "md5": "ccfa94859ab735798f01cac95c80ac4e"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_bark_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_bark_arm_4k.jpg",
+          "bytes": 8823483,
+          "md5": "6dda73648196ad0164323968023133f6"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_trunk_a_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_trunk_a_nor_gl_4k.jpg",
+          "bytes": 12315722,
+          "md5": "9aaad315fdb66067286becfdabc88e9a"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_trunk_a_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_trunk_a_diff_4k.jpg",
+          "bytes": 11028102,
+          "md5": "0b69e3e47fcd8690b7d0a691401433a5"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_trunk_a_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_trunk_a_arm_4k.jpg",
+          "bytes": 10852473,
+          "md5": "52c78e4e52ef76a61e66fd0419ef3f65"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_twig_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_twig_nor_gl_4k.jpg",
+          "bytes": 5189283,
+          "md5": "185d65b5d97373c1278f0b99d9ace9fe"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_twig_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_twig_diff_4k.jpg",
+          "bytes": 3465929,
+          "md5": "e9c1a9228649b57149615e14a6d188b1"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_twig_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_twig_arm_4k.jpg",
+          "bytes": 3840072,
+          "md5": "a3f4d626d49da17622591b91515b6778"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_trunk_b_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_trunk_b_nor_gl_4k.jpg",
+          "bytes": 10805633,
+          "md5": "ea271359e83b6f600192d4ac4d2c4b7c"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_trunk_b_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_trunk_b_diff_4k.jpg",
+          "bytes": 8864514,
+          "md5": "7a31279d2fcd045b1706f3f78f1a6249"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fir_tree_01_trunk_b_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fir_tree_01/fir_tree_01_trunk_b_arm_4k.jpg",
+          "bytes": 9542766,
+          "md5": "7e78d5ce79a3d265b571a93481b7473e"
+        },
+        {
+          "role": "include",
+          "relative": "fir_tree_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fir_tree_01/fir_tree_01.bin",
+          "bytes": 478462204,
+          "md5": "26d2bf6d4d2e32d3524e8fa3760f643f"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/pine_sapling_medium",
+      "id": "pine_sapling_medium",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Sapling_M",
+      "note": "",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "pine_sapling_medium_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/pine_sapling_medium/pine_sapling_medium_4k.gltf",
+          "bytes": 16365,
+          "md5": "a37bf7bccee81b1a1a0a7dd37a44a9bb"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_medium_bark_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_medium/pine_sapling_medium_bark_nor_gl_4k.jpg",
+          "bytes": 10052192,
+          "md5": "ec5566f44be52dcfe439a781f5f8f077"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_medium_bark_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_medium/pine_sapling_medium_bark_diff_4k.jpg",
+          "bytes": 8114102,
+          "md5": "68011b284f73f153c65884d39cf42adb"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_medium_bark_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_medium/pine_sapling_medium_bark_arm_4k.jpg",
+          "bytes": 9499989,
+          "md5": "b713cffa1227391c35a40de58136dbe3"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_medium_twig_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_medium/pine_sapling_medium_twig_nor_gl_4k.jpg",
+          "bytes": 10517250,
+          "md5": "8fac3581155440c84c07df58fd923677"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_medium_twig_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_medium/pine_sapling_medium_twig_diff_4k.jpg",
+          "bytes": 5052372,
+          "md5": "3737fc64698acd22af0edc2f8314eb58"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_medium_twig_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_medium/pine_sapling_medium_twig_arm_4k.jpg",
+          "bytes": 4799415,
+          "md5": "52f559fa614a0a0e48abdd0c52c154ee"
+        },
+        {
+          "role": "include",
+          "relative": "pine_sapling_medium.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_sapling_medium/pine_sapling_medium.bin",
+          "bytes": 263481032,
+          "md5": "6222913e58a2c08f79ed66e8b882f8ac"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/pine_sapling_small",
+      "id": "pine_sapling_small",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Sapling_S",
+      "note": "",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "pine_sapling_small_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/pine_sapling_small/pine_sapling_small_4k.gltf",
+          "bytes": 11442,
+          "md5": "3982b37f00f839f4187127a1f5c83464"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_small_twig_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_twig_arm_4k.jpg",
+          "bytes": 3874931,
+          "md5": "b7919a514fa141efa29381c4261d246e"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_small_bark_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_bark_arm_4k.jpg",
+          "bytes": 9499989,
+          "md5": "b713cffa1227391c35a40de58136dbe3"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_small_twig_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_twig_nor_gl_4k.jpg",
+          "bytes": 9247439,
+          "md5": "a783cd29fad4db384c76036dc8ae6385"
+        },
+        {
+          "role": "include",
+          "relative": "pine_sapling_small.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_sapling_small/pine_sapling_small.bin",
+          "bytes": 17771796,
+          "md5": "76dd1802d8de128c812f2e124a258b35"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_small_bark_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_bark_nor_gl_4k.jpg",
+          "bytes": 10052192,
+          "md5": "ec5566f44be52dcfe439a781f5f8f077"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_small_bark_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_bark_diff_4k.jpg",
+          "bytes": 8114102,
+          "md5": "68011b284f73f153c65884d39cf42adb"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_sapling_small_twig_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_sapling_small/pine_sapling_small_twig_diff_4k.jpg",
+          "bytes": 4859889,
+          "md5": "7e963a35d4b3304e23552a02774f54e9"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/pine_roots",
+      "id": "pine_roots",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Roots",
+      "note": "Nanite. Sink into the landscape with RVT.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "pine_roots_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/pine_roots/pine_roots_4k.gltf",
+          "bytes": 5161,
+          "md5": "87a7ec4a2dcb5348cc278a084f3092ca"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_roots_a_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_roots/pine_roots_a_nor_gl_4k.jpg",
+          "bytes": 20565984,
+          "md5": "e7bd282dcfb24e3170d5f399282b2d99"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_roots_a_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_roots/pine_roots_a_diff_4k.jpg",
+          "bytes": 9776217,
+          "md5": "f7d808040db2f276538aadc99e580c30"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_roots_a_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_roots/pine_roots_a_arm_4k.jpg",
+          "bytes": 11106572,
+          "md5": "9469f337fe857c7eed8a961512e0b621"
+        },
+        {
+          "role": "include",
+          "relative": "pine_roots.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_roots/pine_roots.bin",
+          "bytes": 3753376,
+          "md5": "55ca478cc9135baa10be976931ee57a7"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_roots_b_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_roots/pine_roots_b_diff_4k.jpg",
+          "bytes": 9881359,
+          "md5": "10c5edd23e0302364231283fa0c65c71"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_roots_b_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_roots/pine_roots_b_arm_4k.jpg",
+          "bytes": 11466988,
+          "md5": "5a4a1f611dfeadf3cd16ab6069d57768"
+        },
+        {
+          "role": "include",
+          "relative": "textures/pine_roots_b_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/pine_roots/pine_roots_b_nor_gl_4k.jpg",
+          "bytes": 20437122,
+          "md5": "987d2a74e9e3b69cbc0b4aca587d5ff0"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/tree_stump_01",
+      "id": "tree_stump_01",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Stump_01",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "tree_stump_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/tree_stump_01/tree_stump_01_4k.gltf",
+          "bytes": 2793,
+          "md5": "539fe26ff4b7e213d114a2755ec7c602"
+        },
+        {
+          "role": "include",
+          "relative": "tree_stump_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tree_stump_01/tree_stump_01.bin",
+          "bytes": 965380,
+          "md5": "acb292727949126b92e58217fd50fca9"
+        },
+        {
+          "role": "include",
+          "relative": "textures/tree_stump_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/tree_stump_01/tree_stump_01_diff_4k.jpg",
+          "bytes": 9987244,
+          "md5": "d269c3bc3d36938df4d35ad315d472f4"
+        },
+        {
+          "role": "include",
+          "relative": "textures/tree_stump_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/tree_stump_01/tree_stump_01_arm_4k.jpg",
+          "bytes": 8875846,
+          "md5": "8668ae8eeb15faa61dbd051f9e41f9e3"
+        },
+        {
+          "role": "include",
+          "relative": "textures/tree_stump_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/tree_stump_01/tree_stump_01_nor_gl_4k.jpg",
+          "bytes": 14989535,
+          "md5": "97502282158a0c82c03488b973bc2317"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/tree_stump_02",
+      "id": "tree_stump_02",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Stump_02",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "tree_stump_02_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/tree_stump_02/tree_stump_02_4k.gltf",
+          "bytes": 2802,
+          "md5": "34b1835bbb88481593ed08584b2e68eb"
+        },
+        {
+          "role": "include",
+          "relative": "textures/tree_stump_02_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/tree_stump_02/tree_stump_02_nor_gl_4k.jpg",
+          "bytes": 19767095,
+          "md5": "163c43dd7252eda4e368aa01d531f126"
+        },
+        {
+          "role": "include",
+          "relative": "tree_stump_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tree_stump_02/tree_stump_02.bin",
+          "bytes": 1433880,
+          "md5": "87f18fe07707d421da70fa2f69b12366"
+        },
+        {
+          "role": "include",
+          "relative": "textures/tree_stump_02_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/tree_stump_02/tree_stump_02_diff_4k.jpg",
+          "bytes": 12099759,
+          "md5": "ed2f8f56808f6d645e946f70a7440fdc"
+        },
+        {
+          "role": "include",
+          "relative": "textures/tree_stump_02_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/tree_stump_02/tree_stump_02_arm_4k.jpg",
+          "bytes": 9950257,
+          "md5": "0535f419bfb50200c6649931b9541271"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/dead_tree_trunk",
+      "id": "dead_tree_trunk",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Snag_01",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "dead_tree_trunk_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/dead_tree_trunk/dead_tree_trunk_4k.gltf",
+          "bytes": 2812,
+          "md5": "018385329d497fe4319c284218d1933a"
+        },
+        {
+          "role": "include",
+          "relative": "textures/dead_tree_trunk_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/dead_tree_trunk/dead_tree_trunk_arm_4k.jpg",
+          "bytes": 8796469,
+          "md5": "d3b45a0466bc2758c77809a89d09daa6"
+        },
+        {
+          "role": "include",
+          "relative": "textures/dead_tree_trunk_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/dead_tree_trunk/dead_tree_trunk_nor_gl_4k.jpg",
+          "bytes": 12570581,
+          "md5": "d6c6aeb0b1d291d4ca7b37f761fb0ff2"
+        },
+        {
+          "role": "include",
+          "relative": "textures/dead_tree_trunk_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/dead_tree_trunk/dead_tree_trunk_diff_4k.jpg",
+          "bytes": 8678984,
+          "md5": "6b2658241d41fa84b9e04242125fdb80"
+        },
+        {
+          "role": "include",
+          "relative": "dead_tree_trunk.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dead_tree_trunk/dead_tree_trunk.bin",
+          "bytes": 2293788,
+          "md5": "2a2b05e67a5c51fba5fc7591a7857957"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/dry_branches_medium_01",
+      "id": "dry_branches_medium_01",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Branches",
+      "note": "",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "dry_branches_medium_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/dry_branches_medium_01/dry_branches_medium_01_4k.gltf",
+          "bytes": 5844,
+          "md5": "7b6bb8b4dc021b9a201a7cbffe1cd8e9"
+        },
+        {
+          "role": "include",
+          "relative": "textures/dry_branches_medium_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/dry_branches_medium_01/dry_branches_medium_01_arm_4k.jpg",
+          "bytes": 10553391,
+          "md5": "38b33262be8b7b5249abb7ede00dd27a"
+        },
+        {
+          "role": "include",
+          "relative": "textures/dry_branches_medium_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/dry_branches_medium_01/dry_branches_medium_01_nor_gl_4k.jpg",
+          "bytes": 17675493,
+          "md5": "f95d663b67c28801ca8270ae0d524646"
+        },
+        {
+          "role": "include",
+          "relative": "dry_branches_medium_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dry_branches_medium_01/dry_branches_medium_01.bin",
+          "bytes": 465172,
+          "md5": "10de852c8bf38e3f3ca5fb1d6c8de9d0"
+        },
+        {
+          "role": "include",
+          "relative": "textures/dry_branches_medium_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/dry_branches_medium_01/dry_branches_medium_01_diff_4k.jpg",
+          "bytes": 10185598,
+          "md5": "27f64a3213491b3ea99436b40ad23137"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/fern_02",
+      "id": "fern_02",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_Fern",
+      "note": "Masked. Do not force Nanite if the cards break.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "fern_02_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/fern_02/fern_02_4k.gltf",
+          "bytes": 6899,
+          "md5": "10425c45145273a2899b8cc585592d2e"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fern_02_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_diff_4k.jpg",
+          "bytes": 3025392,
+          "md5": "07642c942fe65ae5b03b212398ba7004"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fern_02_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_nor_gl_4k.jpg",
+          "bytes": 5058951,
+          "md5": "1a35f2135cd71a64a255406b11f988a2"
+        },
+        {
+          "role": "include",
+          "relative": "fern_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin",
+          "bytes": 176176,
+          "md5": "c061e9255f7d36ae9ce0e92ef3e100b2"
+        },
+        {
+          "role": "include",
+          "relative": "textures/fern_02_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_arm_4k.jpg",
+          "bytes": 2569142,
+          "md5": "37426a24b433a05fe3958acc34232ede"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/moss_01",
+      "id": "moss_01",
+      "kind": "model",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Meshes/canyon/SM_Canyon_MossClump",
+      "note": "Shaded wall only.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "moss_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/moss_01/moss_01_4k.gltf",
+          "bytes": 18481,
+          "md5": "840f3d9f2417f6154b5c0d7345a73f24"
+        },
+        {
+          "role": "include",
+          "relative": "textures/moss_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/moss_01/moss_01_nor_gl_4k.jpg",
+          "bytes": 6643244,
+          "md5": "c0924ee9fc1365a0d0510748e6f15628"
+        },
+        {
+          "role": "include",
+          "relative": "textures/moss_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/moss_01/moss_01_diff_4k.jpg",
+          "bytes": 1562699,
+          "md5": "f5e3cb94fddab99ad6fd840eff617bfc"
+        },
+        {
+          "role": "include",
+          "relative": "textures/moss_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/moss_01/moss_01_arm_4k.jpg",
+          "bytes": 3365305,
+          "md5": "e58801aaf4f23793247bd5e35396fa27"
+        },
+        {
+          "role": "include",
+          "relative": "moss_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/moss_01/moss_01.bin",
+          "bytes": 7260,
+          "md5": "cdb092878a81b3208a162d79546892fe"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/grass_medium_01",
+      "id": "grass_medium_01",
+      "kind": "model",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Meshes/meadow/SM_Meadow_Grass_01",
+      "note": "Masked ground cover.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "grass_medium_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_01/grass_medium_01_4k.gltf",
+          "bytes": 27110,
+          "md5": "cbf337dded5cddf8479d191e43eda4c5"
+        },
+        {
+          "role": "include",
+          "relative": "textures/grass_medium_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_01/grass_medium_01_nor_gl_4k.jpg",
+          "bytes": 13029348,
+          "md5": "6450e32120c06177c401fc75c6a8e860"
+        },
+        {
+          "role": "include",
+          "relative": "textures/grass_medium_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_01/grass_medium_01_diff_4k.jpg",
+          "bytes": 3505106,
+          "md5": "0beab1cd73aabb4199870bcb73cbb623"
+        },
+        {
+          "role": "include",
+          "relative": "textures/grass_medium_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_01/grass_medium_01_arm_4k.jpg",
+          "bytes": 7482258,
+          "md5": "1010605cd930feec294b9f031d2cbf2f"
+        },
+        {
+          "role": "include",
+          "relative": "grass_medium_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_medium_01/grass_medium_01.bin",
+          "bytes": 1006632,
+          "md5": "e0527a0561c2dae5b7b5c1b478d8c6bf"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/grass_medium_02",
+      "id": "grass_medium_02",
+      "kind": "model",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Meshes/meadow/SM_Meadow_Grass_02",
+      "note": "Masked ground cover.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "grass_medium_02_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02_4k.gltf",
+          "bytes": 8864,
+          "md5": "f172ef7e7a898b42c87cef1b6025e209"
+        },
+        {
+          "role": "include",
+          "relative": "textures/grass_medium_02_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_nor_gl_4k.jpg",
+          "bytes": 1086202,
+          "md5": "ba185c444eb8b556d30046e0581e5037"
+        },
+        {
+          "role": "include",
+          "relative": "textures/grass_medium_02_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_diff_4k.jpg",
+          "bytes": 1323661,
+          "md5": "8aa6513fe1445291fe5a629028319605"
+        },
+        {
+          "role": "include",
+          "relative": "textures/grass_medium_02_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_arm_4k.jpg",
+          "bytes": 1961175,
+          "md5": "bb17e3f5452cba4d5bcdd14a9df0c0ca"
+        },
+        {
+          "role": "include",
+          "relative": "grass_medium_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin",
+          "bytes": 272048,
+          "md5": "145041ae03fe02783a0adbd1cdcb4988"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rock_moss_set_01",
+      "id": "rock_moss_set_01",
+      "kind": "model",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Meshes/canyon/SM_Canyon_MossRocks_01",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "rock_moss_set_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_moss_set_01/rock_moss_set_01_4k.gltf",
+          "bytes": 9987,
+          "md5": "09736a9a2e244b69ce18efe42f62ec66"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_moss_set_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_moss_set_01/rock_moss_set_01_diff_4k.jpg",
+          "bytes": 2530683,
+          "md5": "155da18d6f87bd29a809ab9bfb6db019"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_moss_set_01_rough_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_moss_set_01/rock_moss_set_01_rough_4k.jpg",
+          "bytes": 1021159,
+          "md5": "b1e0e9779f59585f47731242c36dc257"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_moss_set_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_moss_set_01/rock_moss_set_01_nor_gl_4k.jpg",
+          "bytes": 3168973,
+          "md5": "c6f0e603d7ddf5953e90ef7fb4c5a20f"
+        },
+        {
+          "role": "include",
+          "relative": "rock_moss_set_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin",
+          "bytes": 1466380,
+          "md5": "207a51c9f56d34732e9814bbf9cc07b1"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rock_moss_set_02",
+      "id": "rock_moss_set_02",
+      "kind": "model",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Meshes/canyon/SM_Canyon_MossRocks_02",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "rock_moss_set_02_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_moss_set_02/rock_moss_set_02_4k.gltf",
+          "bytes": 11608,
+          "md5": "f14e2640ad380c371b1d5423fdc362d0"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_moss_set_02_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_moss_set_02/rock_moss_set_02_nor_gl_4k.jpg",
+          "bytes": 3597653,
+          "md5": "a719a2d3f901ba275970f125488ede09"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_moss_set_02_rough_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_moss_set_02/rock_moss_set_02_rough_4k.jpg",
+          "bytes": 1663773,
+          "md5": "3a713fbcb0512e69f7c042e954095169"
+        },
+        {
+          "role": "include",
+          "relative": "rock_moss_set_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_02/rock_moss_set_02.bin",
+          "bytes": 1316572,
+          "md5": "a63878339f14feceab7347cc28110eaa"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_moss_set_02_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_moss_set_02/rock_moss_set_02_diff_4k.jpg",
+          "bytes": 2893305,
+          "md5": "b16253d14fa2f3b23f182767779cb775"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/boulder_01",
+      "id": "boulder_01",
+      "kind": "model",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Meshes/glacial/SM_Glacial_Boulder",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "boulder_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/boulder_01/boulder_01_4k.gltf",
+          "bytes": 2773,
+          "md5": "64a2ae2d9b1d8bc95f8334fd4cc9f72b"
+        },
+        {
+          "role": "include",
+          "relative": "textures/boulder_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/boulder_01/boulder_01_arm_4k.jpg",
+          "bytes": 7802675,
+          "md5": "f3bc62981f695346b621b545d4771417"
+        },
+        {
+          "role": "include",
+          "relative": "boulder_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/boulder_01/boulder_01.bin",
+          "bytes": 2938808,
+          "md5": "27a19fa031d8b4c3a09261f19c444dc5"
+        },
+        {
+          "role": "include",
+          "relative": "textures/boulder_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/boulder_01/boulder_01_nor_gl_4k.jpg",
+          "bytes": 19220463,
+          "md5": "c4d95f5c52d4552b10636c94cc54835e"
+        },
+        {
+          "role": "include",
+          "relative": "textures/boulder_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/boulder_01/boulder_01_diff_4k.jpg",
+          "bytes": 13282817,
+          "md5": "0bceced14031539cff10d992df24be0e"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rock_09",
+      "id": "rock_09",
+      "kind": "model",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Meshes/canyon/SM_Canyon_Boulder",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "rock_09_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_09/rock_09_4k.gltf",
+          "bytes": 2745,
+          "md5": "e08dcdd165e1601f935da94805346573"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_09_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_09/rock_09_arm_4k.jpg",
+          "bytes": 2432438,
+          "md5": "a686bccacbfa11a4d899ab16f35a0cf1"
+        },
+        {
+          "role": "include",
+          "relative": "rock_09.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_09/rock_09.bin",
+          "bytes": 286592,
+          "md5": "6f2f71c9ca594566c1a3b29da27293a1"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_09_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_09/rock_09_diff_4k.jpg",
+          "bytes": 6793356,
+          "md5": "641bc2bfaea70e4c93d2c64f465aad90"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_09_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_09/rock_09_nor_gl_4k.jpg",
+          "bytes": 7967500,
+          "md5": "a45e568ad0433267a8945655cd33ae7e"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rock_07",
+      "id": "rock_07",
+      "kind": "model",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/Meshes/meadow/SM_Meadow_Rock",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "rock_07_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_07/rock_07_4k.gltf",
+          "bytes": 2979,
+          "md5": "00c41fa453f9644021f5ec4ddf19742e"
+        },
+        {
+          "role": "include",
+          "relative": "rock_07.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin",
+          "bytes": 468936,
+          "md5": "817b2cfd1626cb06f18a825f87f58ec3"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_07_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_arm_4k.jpg",
+          "bytes": 2308060,
+          "md5": "2674759c048370ae200e9573f2dbd426"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_07_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_nor_gl_4k.jpg",
+          "bytes": 9934279,
+          "md5": "70835832d757ed97293565f573bf68b3"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_07_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_07/rock_07_diff_4k.jpg",
+          "bytes": 7671132,
+          "md5": "f6ee75f0540e35919406483601b259aa"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rock_face_01",
+      "id": "rock_face_01",
+      "kind": "model",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Meshes/canyon/SM_Canyon_Face",
+      "note": "Nanite hero cliff.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "rock_face_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/rock_face_01/rock_face_01_4k.gltf",
+          "bytes": 2793,
+          "md5": "a708379d5844343576a22c78b88a99e5"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_face_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_face_01/rock_face_01_diff_4k.jpg",
+          "bytes": 11448620,
+          "md5": "ff25dfccab87de72915e1dd59de78216"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_face_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_face_01/rock_face_01_nor_gl_4k.jpg",
+          "bytes": 15185239,
+          "md5": "c4767807397e14d58aaedb78fb8c1c3b"
+        },
+        {
+          "role": "include",
+          "relative": "textures/rock_face_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/rock_face_01/rock_face_01_arm_4k.jpg",
+          "bytes": 9914555,
+          "md5": "2bb97d12098b87741b6930b59291a5d3"
+        },
+        {
+          "role": "include",
+          "relative": "rock_face_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_01/rock_face_01.bin",
+          "bytes": 476436,
+          "md5": "06caed23e725af568b64f8cbee210c1c"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/root_cluster_01",
+      "id": "root_cluster_01",
+      "kind": "model",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Meshes/alpine/SM_Alpine_RootCluster",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "root_cluster_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/root_cluster_01/root_cluster_01_4k.gltf",
+          "bytes": 2827,
+          "md5": "5c537c43a7d7ce1595c82b985c6ce5af"
+        },
+        {
+          "role": "include",
+          "relative": "textures/root_cluster_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/root_cluster_01/root_cluster_01_arm_4k.jpg",
+          "bytes": 12474013,
+          "md5": "a3b62d2c2a0756a0890ccca09bf1bb16"
+        },
+        {
+          "role": "include",
+          "relative": "textures/root_cluster_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/root_cluster_01/root_cluster_01_nor_gl_4k.jpg",
+          "bytes": 20758647,
+          "md5": "2b5962448b2e4d1ec9d7c8e6e5d38bd4"
+        },
+        {
+          "role": "include",
+          "relative": "textures/root_cluster_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/root_cluster_01/root_cluster_01_diff_4k.jpg",
+          "bytes": 11840519,
+          "md5": "e6e0abae5327390b8fd9dbd26d7d5e0e"
+        },
+        {
+          "role": "include",
+          "relative": "root_cluster_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/root_cluster_01/root_cluster_01.bin",
+          "bytes": 6464764,
+          "md5": "0e64cb42ea471829b95151e08888d8e1"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/coast_rocks_05",
+      "id": "coast_rocks_05",
+      "kind": "model",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Meshes/coast/SM_Coast_Rocks",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "coast_rocks_05_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/coast_rocks_05/coast_rocks_05_4k.gltf",
+          "bytes": 2821,
+          "md5": "20e7761df5cb4bd9a7771583cd58bfe1"
+        },
+        {
+          "role": "include",
+          "relative": "coast_rocks_05.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coast_rocks_05/coast_rocks_05.bin",
+          "bytes": 22102224,
+          "md5": "9d4e639dd13128e96335a5d9828b3f47"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coast_rocks_05_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coast_rocks_05/coast_rocks_05_nor_gl_4k.jpg",
+          "bytes": 17716716,
+          "md5": "75498facd3e52c8afbeb00d84f666a17"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coast_rocks_05_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coast_rocks_05/coast_rocks_05_diff_4k.jpg",
+          "bytes": 12157163,
+          "md5": "a5924ca5f31a783874c47569b9a9f842"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coast_rocks_05_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coast_rocks_05/coast_rocks_05_arm_4k.jpg",
+          "bytes": 10242175,
+          "md5": "7f2b8e09351b6baf05aa7cf6ac50ade2"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/coastal_cliff_01",
+      "id": "coastal_cliff_01",
+      "kind": "model",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Meshes/coast/SM_Coast_Cliff_01",
+      "note": "Nanite. Steepens the heightfield scarp.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "coastal_cliff_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/coastal_cliff_01/coastal_cliff_01_4k.gltf",
+          "bytes": 2825,
+          "md5": "25bc1756f311d07e321aafe07f8c03f7"
+        },
+        {
+          "role": "include",
+          "relative": "coastal_cliff_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coastal_cliff_01/coastal_cliff_01.bin",
+          "bytes": 13179840,
+          "md5": "d9f1e368b18c018e158d06ab9d924646"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coastal_cliff_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coastal_cliff_01/coastal_cliff_01_diff_4k.jpg",
+          "bytes": 7803431,
+          "md5": "14298d23d36e717111e2f6a208f61565"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coastal_cliff_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coastal_cliff_01/coastal_cliff_01_arm_4k.jpg",
+          "bytes": 7590209,
+          "md5": "b92548e874e430a44cf9dc0c40c941a8"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coastal_cliff_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coastal_cliff_01/coastal_cliff_01_nor_gl_4k.jpg",
+          "bytes": 9866914,
+          "md5": "e962b55e2917e36969889f6d265ec688"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/coastal_cliff_02",
+      "id": "coastal_cliff_02",
+      "kind": "model",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Meshes/coast/SM_Coast_Cliff_02",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "coastal_cliff_02_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/coastal_cliff_02/coastal_cliff_02_4k.gltf",
+          "bytes": 3220,
+          "md5": "a767200bd4a376a33bea237a71c94bda"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coastal_cliff_02_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coastal_cliff_02/coastal_cliff_02_nor_gl_4k.jpg",
+          "bytes": 16465173,
+          "md5": "fa4dbbde2f26f31a621db00db3ec77b1"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coastal_cliff_02_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coastal_cliff_02/coastal_cliff_02_arm_4k.jpg",
+          "bytes": 7364330,
+          "md5": "e6cb23f51753857840760b7efea03cd3"
+        },
+        {
+          "role": "include",
+          "relative": "coastal_cliff_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coastal_cliff_02/coastal_cliff_02.bin",
+          "bytes": 26773008,
+          "md5": "e6324e54479fd0f9aefe707dfa9e728b"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coastal_cliff_02_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coastal_cliff_02/coastal_cliff_02_diff_4k.jpg",
+          "bytes": 8468918,
+          "md5": "2c189af63bd9d8f4725db2d4765747aa"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/sand_rocks_small_01",
+      "id": "sand_rocks_small_01",
+      "kind": "model",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Meshes/coast/SM_Coast_SandRocks",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "sand_rocks_small_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/sand_rocks_small_01/sand_rocks_small_01_4k.gltf",
+          "bytes": 2887,
+          "md5": "007bb6b88b19297e8a80a47bccb6e0ce"
+        },
+        {
+          "role": "include",
+          "relative": "sand_rocks_small_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/sand_rocks_small_01/sand_rocks_small_01.bin",
+          "bytes": 21253052,
+          "md5": "327c5e2efdde87ecf9d89bbe90ed923e"
+        },
+        {
+          "role": "include",
+          "relative": "textures/sand_rocks_small_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/sand_rocks_small_01/sand_rocks_small_01_nor_gl_4k.jpg",
+          "bytes": 16250780,
+          "md5": "07fd06ce93954ef52364198d4dc659d8"
+        },
+        {
+          "role": "include",
+          "relative": "textures/sand_rocks_small_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/sand_rocks_small_01/sand_rocks_small_01_diff_4k.jpg",
+          "bytes": 8924059,
+          "md5": "1974fd7bf1cefd09b14b0dc222976368"
+        },
+        {
+          "role": "include",
+          "relative": "textures/sand_rocks_small_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/sand_rocks_small_01/sand_rocks_small_01_arm_4k.jpg",
+          "bytes": 9389934,
+          "md5": "9b147fc0d9310fe59ed0b1904e4bb819"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/coast_line_01",
+      "id": "coast_line_01",
+      "kind": "model",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Meshes/coast/SM_Coast_Shoreline",
+      "note": "Nanite.",
+      "files": [
+        {
+          "role": "gltf",
+          "relative": "coast_line_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/coast_line_01/coast_line_01_4k.gltf",
+          "bytes": 2820,
+          "md5": "9a56d5104fc8fed78163cddfda7bd843"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coast_line_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coast_line_01/coast_line_01_diff_4k.jpg",
+          "bytes": 9261909,
+          "md5": "99b5cc2f3c9ae748e5c4e2445153f696"
+        },
+        {
+          "role": "include",
+          "relative": "coast_line_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coast_line_01/coast_line_01.bin",
+          "bytes": 15197348,
+          "md5": "ce691184592e23391d202f37a13c9b97"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coast_line_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coast_line_01/coast_line_01_arm_4k.jpg",
+          "bytes": 11076815,
+          "md5": "bfbc25e58253b6afa8e7b9fb7cf761a9"
+        },
+        {
+          "role": "include",
+          "relative": "textures/coast_line_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/coast_line_01/coast_line_01_nor_gl_4k.jpg",
+          "bytes": 15055495,
+          "md5": "08ffe80fe40c3208648094f4e6efd763"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/overcast_soil_puresky",
+      "id": "overcast_soil_puresky",
+      "kind": "hdri",
+      "biome": "shared",
+      "ue_path": "/Game/Art/HDRI/HDR_Sky_Overcast",
+      "note": "Primary overcast lighting HDRI. Pure sky.",
+      "files": [
+        {
+          "role": "hdri",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/overcast_soil_puresky_4k.hdr",
+          "bytes": 16949123,
+          "md5": "8c05e24908d99a6c4c5c1a63d753df3f",
+          "format": "hdr"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/snow_field_puresky",
+      "id": "snow_field_puresky",
+      "kind": "hdri",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/HDRI/HDR_Sky_SnowOvercast",
+      "note": "Cirque overcast. Pure sky.",
+      "files": [
+        {
+          "role": "hdri",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/snow_field_puresky_4k.hdr",
+          "bytes": 16283255,
+          "md5": "5f111edeafa4cc723d78a74901a5c402",
+          "format": "hdr"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/rogland_overcast",
+      "id": "rogland_overcast",
+      "kind": "hdri",
+      "biome": "meadow",
+      "ue_path": "/Game/Art/HDRI/HDR_Sky_OpenOvercast",
+      "note": "Open overcast, low contrast.",
+      "files": [
+        {
+          "role": "hdri",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/rogland_overcast_4k.hdr",
+          "bytes": 24583900,
+          "md5": "13e63d14f5132ff9e3362a1e8802781b",
+          "format": "hdr"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/pine_picnic",
+      "id": "pine_picnic",
+      "kind": "hdri",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/HDRI/HDR_Ref_PineInterior",
+      "note": "Forest interior reference. Not the sun.",
+      "files": [
+        {
+          "role": "hdri",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/pine_picnic_4k.hdr",
+          "bytes": 28492265,
+          "md5": "d3e8c6835fa51180ec878b17d7a27f6f",
+          "format": "hdr"
+        }
+      ]
+    },
+    {
+      "source": "Poly Haven",
+      "license": "CC0 1.0",
+      "page": "https://polyhaven.com/a/schachen_forest",
+      "id": "schachen_forest",
+      "kind": "hdri",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/HDRI/HDR_Ref_ForestOvercast",
+      "note": "Second forest reference. Not the sun.",
+      "files": [
+        {
+          "role": "hdri",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/schachen_forest_4k.hdr",
+          "bytes": 28825974,
+          "md5": "d6370b1e7adf81c58603435b93ae07a7",
+          "format": "hdr"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Rock064",
+      "id": "Rock064",
+      "kind": "texture",
+      "biome": "canyon",
+      "ue_path": "/Game/Art/Terrain/canyon/T_Canyon_ACG_MossRock",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Rock064_4K-PNG.zip",
+          "bytes": 280044011,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Rock064",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Rock063",
+      "id": "Rock063",
+      "kind": "texture",
+      "biome": "coast",
+      "ue_path": "/Game/Art/Terrain/coast/T_Coast_ACG_Cliff",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Rock063_4K-PNG.zip",
+          "bytes": 132415053,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Rock063",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Ground037",
+      "id": "Ground037",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_ACG_ForestFloor",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Ground037_4K-PNG.zip",
+          "bytes": 279834917,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Ground037",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Ground106",
+      "id": "Ground106",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_ACG_ForestMud",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Ground106_4K-PNG.zip",
+          "bytes": 299045217,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Ground106",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Snow015",
+      "id": "Snow015",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_ACG_Snow",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Snow015_4K-PNG.zip",
+          "bytes": 296701240,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Snow015",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Gravel043",
+      "id": "Gravel043",
+      "kind": "texture",
+      "biome": "glacial",
+      "ue_path": "/Game/Art/Terrain/glacial/T_Glacial_ACG_Gravel",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Gravel043_4K-PNG.zip",
+          "bytes": 295166334,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Gravel043",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/Bark014",
+      "id": "Bark014",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_ACG_Bark",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=Bark014_4K-PNG.zip",
+          "bytes": 251926393,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/Bark014",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    },
+    {
+      "source": "ambientCG",
+      "license": "CC0 1.0",
+      "page": "https://ambientcg.com/a/ScatteredLeaves009",
+      "id": "ScatteredLeaves009",
+      "kind": "texture",
+      "biome": "alpine",
+      "ue_path": "/Game/Art/Terrain/alpine/T_Alpine_ACG_Leaves",
+      "note": "surface-photogrammetry",
+      "files": [
+        {
+          "role": "zip",
+          "url": "https://ambientcg.com/get?file=ScatteredLeaves009_4K-PNG.zip",
+          "bytes": 305238921,
+          "md5": null,
+          "format": "4K-PNG",
+          "page": "https://ambientcg.com/a/ScatteredLeaves009",
+          "technique": "surface-photogrammetry"
+        }
+      ]
+    }
+  ]
+}

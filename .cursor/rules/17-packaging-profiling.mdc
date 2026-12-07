@@ -1,0 +1,16 @@
+---
+description: 打包、IoStore 和性能捕捉。蒸馏自 unreal-packaging 与 performance-optimization，目标仍是 UE 5.5。
+alwaysApply: false
+---
+
+# 打包与性能
+
+来源：`unreal-packaging`、`performance-optimization`。打包命令按本机安装的 UE 5.5，不按 5.8 工具链说明里的 VS 2026。
+
+- `DefaultGame.ini` 使用 pak、IoStore 和 Oodle Kraken。Cook 地图是 `/Game/Maps/CairnReach`。不要 Cook `ContentSource`，那里是导入前的原文件。
+- 开发期配置是 Development。发行包再改 Shipping。编辑器开着时不要并行跑一套完整编译。
+- 命令行形态：`RunUAT BuildCookRun -project=Cairn.uproject -platform=Win64 -clientconfig=Development -cook -stage -pak -iostore`。失败时读 Cook 日志里的第一条资产错误，不要只看 UAT 摘要。
+- 性能记录用 Unreal Insights：`-trace=cpu,gpu,frame,bookmark`。单帧看 `profilegpu`、`stat gpu`、`stat unit`。
+- Nanite 看 `stat nanite` 和 Nanite overdraw 视图。着色器看 Shader Complexity。Lumen 用 `r.Lumen.Visualize`。VSM 用 `r.Shadow.Virtual.Visualize`。
+- 先记录再改一个 cvar。不要为了帧时间关掉 Lumen 或把流送池降到低配预设。池子已经会在显存不够时被 `LimitPoolSizeToVRAM` 夹住。
+- `stat streaming` 和 `ListStreamingTextures` 用来找真正超预算的贴图，而不是无目的地把池子再加大。

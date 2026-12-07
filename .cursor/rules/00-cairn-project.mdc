@@ -1,0 +1,30 @@
+---
+description: Cairn 的工程红线。UE 5.5、照片级风景、禁止伪造 uasset、禁止 AI 贴图。
+alwaysApply: true
+---
+
+# Cairn
+
+Cairn（雾岭）是第一人称、无 HUD、无战斗的风景漫游。世界是一条 8 km × 2 km 的峡湾，从冰斗走到海岸。画质按 UE 5.5 电影级桌面配置，不为低配降规格。
+
+引擎锁定 **Unreal Engine 5.5**（`Cairn.uproject` 的 `EngineAssociation`）。[gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) 是 Apache-2.0 的规范来源，正文核对的是 UE 5.8。写代码时以 5.5 为准，不搬 5.8 才有的 API（例如 Combo 触发器废弃、`.slnx`、5.8 的 PCG Editor Mode）。
+
+## 禁止
+
+- 不手写、不十六进制修补 `.uasset`、`.umap`、`.uexp`、`.ubulk`。能用 C++、ini、HLSL、Python 表达的内容必须写成这些文件。
+- 不把 AI 生成的贴图或网格放进工程。核心表面来自摄影测量或已核实的 CC0 扫描。高度图要么是 `Tools/prepare_height.py` 的解析峡湾，要么是 USGS 3DEP / Copernicus DEM GLO-30。
+- 不把 Electric Dreams、Fab/Megascans、Sonniss 音效的二进制再提交到 git。
+- 不把行为树、对话、商店、战斗系统加进来。飞鸟是 Niagara，不是 AI。
+
+## 模块
+
+唯一游戏模块是 `Cairn`，`LoadingPhase` 为 `PostConfigInit`。`FCairnModule::StartupModule` 把 `<Project>/Shaders` 映射到 `/Cairn`。自定义 `UMaterialExpression` 放在这个 Runtime 模块里，`Compile` 和 `MaterialCompiler.h` 放在 `#if WITH_EDITOR` 中。`UnrealEd` 和 `MaterialEditor` 只在 `Target.bBuildEditor` 时加入 `Cairn.Build.cs`。不要再建 `CairnEditor` 模块。
+
+## 规格
+
+- 地形顶点 **8129×2033**。127 quads/section，2 sections/component，32×8 components。XY 缩放 `800000/8128` cm，Z 缩放 `312.5` cm。行 0 是南缘，朝北的阴面。
+- 贴图拉取默认 **4K PNG**。`--res 2k` 只用于预览。不拉 8K，不拉 EXR。HDRI 用同档 `.hdr`。
+- 物理表面已在 `DefaultEngine.ini`：Gravel、WetMud、Grass、ShallowWater、Wood、Snow、Rock、Needles。
+- 命名遵循 Allar：`SM_` `M_` `MI_` `T_` `PM_` `MPC_` `RVT_` `NS_` `MS_` `PCG_` `L_`。
+
+设计细节以 `Docs/TDD.md` 和 `Docs/ArtBible.md` 为准。技能仓库里没有 UE PCG 或技术美术技能，这类规则以本目录和 TDD 为准。

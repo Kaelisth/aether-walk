@@ -1,0 +1,147 @@
+{
+  "source": "authored_fjord",
+  "width": 8129,
+  "height": 2033,
+  "quads_x": 8128,
+  "quads_y": 2032,
+  "section_size": 127,
+  "sections_per_component": 2,
+  "components_x": 32,
+  "components_y": 8,
+  "world_size_x_cm": 800000.0,
+  "world_size_y_cm": 200000.0,
+  "scale_xy_cm": 98.4251968503937,
+  "z_scale_cm": 312.5,
+  "raw_midpoint": 32768,
+  "endian": "little",
+  "row_order": "Y major, X minor. Row 0 is the south edge (north-facing shaded wall). Do not flip Y on import.",
+  "axes": "+X east toward the sea, +Y north, +Z up. Sea level is 0 m.",
+  "import": {
+    "format": "r16",
+    "section_size": 127,
+    "sections_per_component": 2,
+    "number_of_components": {
+      "x": 32,
+      "y": 8
+    },
+    "scale_cm": {
+      "x": 98.4251968503937,
+      "y": 98.4251968503937,
+      "z": 312.5
+    },
+    "enable_edit_layers": true
+  },
+  "biomes": [
+    {
+      "id": "alpine",
+      "name": "Alpine cirque",
+      "u0": 0.0,
+      "u1": 0.2,
+      "x_m": [
+        0.0,
+        1600.0
+      ]
+    },
+    {
+      "id": "glacial",
+      "name": "Glacial outwash",
+      "u0": 0.2,
+      "u1": 0.4,
+      "x_m": [
+        1600.0,
+        3200.0
+      ]
+    },
+    {
+      "id": "canyon",
+      "name": "Basalt canyon",
+      "u0": 0.4,
+      "u1": 0.62,
+      "x_m": [
+        3200.0,
+        4960.0
+      ]
+    },
+    {
+      "id": "meadow",
+      "name": "Wind meadow",
+      "u0": 0.62,
+      "u1": 0.84,
+      "x_m": [
+        4960.0,
+        6720.0
+      ]
+    },
+    {
+      "id": "coast",
+      "name": "Coastal scarp",
+      "u0": 0.84,
+      "u1": 1.0,
+      "x_m": [
+        6720.0,
+        8000.0
+      ]
+    }
+  ],
+  "sha256": "d60b7706f5a3205109fa0a12c7fe12a698210eb9ea9c3c9e4867c9882f667e30",
+  "report": {
+    "min_m": -30.0,
+    "max_m": 785.71,
+    "std_m": 234.56,
+    "tarn_m": 535.34,
+    "lip_m": 606.87,
+    "scarp_top_m": 100.41,
+    "scarp_toe_m": 7.04,
+    "sea_m": -6.07,
+    "canyon_floor_width_m": 338.6,
+    "meadow_floor_width_m": 1017.7,
+    "stations": [
+      {
+        "u": 0.02,
+        "x_m": 160.0,
+        "thalweg_m": 625.5
+      },
+      {
+        "u": 0.118,
+        "x_m": 944.0,
+        "thalweg_m": 535.34
+      },
+      {
+        "u": 0.195,
+        "x_m": 1560.0,
+        "thalweg_m": 606.87
+      },
+      {
+        "u": 0.3,
+        "x_m": 2400.0,
+        "thalweg_m": 448.33
+      },
+      {
+        "u": 0.5,
+        "x_m": 4000.0,
+        "thalweg_m": 177.53
+      },
+      {
+        "u": 0.72,
+        "x_m": 5760.0,
+        "thalweg_m": 70.18
+      },
+      {
+        "u": 0.888,
+        "x_m": 7104.0,
+        "thalweg_m": 100.41
+      },
+      {
+        "u": 0.902,
+        "x_m": 7216.0,
+        "thalweg_m": 7.04
+      },
+      {
+        "u": 0.97,
+        "x_m": 7760.0,
+        "thalweg_m": -6.07
+      }
+    ]
+  },
+  "authored_note": "Analytic sculpture for bootstrap. Replace or blend with a clipped public DEM: USGS 3DEP (public domain) or Copernicus DEM GLO-30 (Free and Open)."
+}

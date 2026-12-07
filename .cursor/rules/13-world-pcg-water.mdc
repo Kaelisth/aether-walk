@@ -1,0 +1,17 @@
+---
+description: 世界、地形、水体和 PCG。禁止均匀撒点。高度图固定 8129×2033。
+alwaysApply: false
+---
+
+# 世界与 PCG
+
+`procedural-gen` 技能里的地牢、波函数塌缩和战利品表不用于本作。只用它的确定性种子。UE PCG 规则以本文和 `Docs/TDD.md` 为准。
+
+- World Partition 地图是 `/Game/Maps/CairnReach`。Data Layer 按生物群落、英雄布景、音频、水体分开。HLOD 用 `WorldPartitionHLODUtilities`。
+- 高度图是 8129×2033、16-bit 小端、无文件头。导入时打开 **Enable Edit Layers**（`bCanHaveLayersContent`）。这个开关必须在创建 Landscape 时打开，事后不能补。
+- 组件：Section Size 127，Sections Per Component 2，32×8。缩放 X=Y=`800000/8128` cm，Z=`312.5`。不要改回 63 quads 的 2017 行。
+- 行 0 是南缘。阴面（法线朝 +Y，即朝北）才长苔藓。+X 朝东，向海。
+- 水体在 Landscape 之后创建。先放 `WaterZone`，再放 Water Body。`zone_extent` 的官方注释是 local space 的 maximum size，按全宽全高（厘米）填写，然后断言包围盒包住地形并外扩 200 m。8 km 分成多段 WaterZone，避免一张水信息贴图像素过大。海洋补 Far Distance Mesh Extent。
+- PCG 必须同时看坡度、海拔、曲率、到河流样条的距离、朝向和树冠排斥。禁止一个密度值均匀撒满。英雄样条和 Exclusion Volume 覆盖程序结果。
+- 树木：坡度 < 25°，离开河岸至少 4 m，冠幅之间用 Self Pruning。蕨类在冠下、离树干 0.4 m 以外。砾石在样条 6 m 内且坡度 < 12°。雪在海拔 > 600 m、坡度 < 35°、避开朝南的坡。
+- 种子固定并可在图上看到。不要每帧 Runtime Generation 整片森林。大面积植被用分区的 Editor Generation，这样才有碰撞和 HLOD。

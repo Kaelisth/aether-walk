@@ -1,0 +1,16 @@
+---
+description: Niagara、MetaSounds 和物理材质脚步。蒸馏自 unreal-niagara、audio-design。
+alwaysApply: false
+---
+
+# 音频与 Niagara
+
+来源：`unreal-niagara`、`unreal-packaging` 不在这里；音频来自 `audio-design`。Niagara 原文针对 5.8，系统、发射器、User 参数和 GPU/CPU 的区分在 5.5 同样适用。
+
+- 系统资产前缀 `NS_`，MetaSound 前缀 `MS_`。从 C++ 生成时暴露 User 参数（风速、雨强、湿度），不把艺术参数写死在发射器里。
+- 落叶、林尘、瀑布雾、远鸟、昆虫的数量要少。粒子系统要有明确边界；雨和雾如果范围大，就用大边界并说明原因，避免每帧裁剪错误。
+- 需要碰撞或表面查询的模拟用 CPU。只做视觉的落叶可以用 GPU。不要每帧 Spawn 无限生命周期的粒子。
+- 脚步由 `EPhysicalSurface` 选择：Gravel、WetMud、Grass、ShallowWater、Wood、Snow、Rock、Needles。表面类型已经写在 `DefaultEngine.ini`。
+- 环境声是分层床：风、水、鸟、雨。风穿过针叶、阔叶和峡谷时换层，不换一首循环音乐。音量随距离和遮挡衰减。
+- MetaSound 能用 5.5 的 Builder API 搭的图就用脚本搭。脚本搭不出的引脚写进文档，不留“待连接”。
+- Sonniss 音效可以进成品，但不能作为音效包再分发，因此不提交到仓库。Freesound 只收页面上标明 CC0 的野外录音。

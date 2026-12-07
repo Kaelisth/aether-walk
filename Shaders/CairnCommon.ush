@@ -1,0 +1,45 @@
+#pragma once
+
+// Virtual path: /Cairn/CairnCommon.ush
+// FCairnModule::StartupModule maps /Cairn onto the project Shaders directory.
+// Feature shaders (hex tiling, triplanar, wetness, wind) include this file.
+// They are added with the material expressions; do not paste engine ShaderPrivate source in here.
+
+#ifndef CAIRN_COMMON_USH
+#define CAIRN_COMMON_USH 1
+
+// Linear albedo. Snow is the only surface allowed above CAIRN_ALBEDO_MAX, and it still stops at CAIRN_SNOW_ALBEDO_MAX.
+#define CAIRN_ALBEDO_MIN 0.02
+#define CAIRN_ALBEDO_MAX 0.90
+#define CAIRN_SNOW_ALBEDO_MAX 0.92
+
+float CairnClampAlbedo(float Luminance, float bSnow)
+{
+	const float Upper = lerp(CAIRN_ALBEDO_MAX, CAIRN_SNOW_ALBEDO_MAX, saturate(bSnow));
+	return clamp(Luminance, CAIRN_ALBEDO_MIN, Upper);
+}
+
+float3 CairnClampAlbedo3(float3 Albedo, float bSnow)
+{
+	const float Peak = max(Albedo.r, max(Albedo.g, Albedo.b));
+	const float Limit = lerp(CAIRN_ALBEDO_MAX, CAIRN_SNOW_ALBEDO_MAX, saturate(bSnow));
+	const float Scale = (Peak > Limit) ? (Limit / max(Peak, 1e-4)) : 1.0;
+	return max(Albedo * Scale, CAIRN_ALBEDO_MIN);
+}
+
+// Public-domain style hash. Not taken from engine shader source.
+float CairnHash12(float2 P)
+{
+	float3 P3 = frac(float3(P.xyx) * 0.1031);
+	P3 += dot(P3, P3.yzx + 33.33);
+	return frac((P3.x + P3.y) * P3.z);
+}
+
+float2 CairnHash22(float2 P)
+{
+	float3 P3 = frac(float3(P.xyx) * float3(0.1031, 0.1030, 0.0973));
+	P3 += dot(P3, P3.yzx + 33.33);
+	return frac((P3.xx + P3.yz) * P3.zy);
+}
+
+#endif

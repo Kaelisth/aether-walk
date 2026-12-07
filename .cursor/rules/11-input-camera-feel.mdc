@@ -1,0 +1,19 @@
+---
+description: 输入、第一人称手感和无 HUD。蒸馏自 unreal-enhanced-input、camera-systems、game-feel、game-ui-ux。
+globs: Source/**/*.{h,cpp}
+alwaysApply: false
+---
+
+# 输入、相机、界面
+
+来源：`unreal-enhanced-input`、`input-systems`、`camera-systems`、`game-feel`、`game-ui-ux`。原文 Enhanced Input 针对 5.8；5.5 没有 5.8 的 Combo 废弃修复，不要用 Combo 触发器。
+
+- 一个意图一个 `UInputAction`：移动和观察是 `Axis2D`，行走/加速、摄影开关是 `Digital`。映射上下文在 C++ 里 `NewObject` 创建，不依赖还不存在的 `IA_`/`IMC_` uasset。资产若以后落地，名字仍是 `IA_` 和 `IMC_`。
+- WASD 合成一条 Axis2D：S 和 A 用 Negate，W 和 S 做 Swizzle。摇杆加 Dead Zone。
+- 在 `PawnClientRestart` 里 `AddMappingContext`，不要在 `BeginPlay` 里抢在 Possess 之前添加。
+- 持续输入绑 `ETriggerEvent::Triggered`。按下和松开绑 `Started` 与 `Completed`。用 `Value.Get<FVector2D>()` 读取 Axis2D。
+- 摄影模式使用更高优先级的映射上下文，退出时 `RemoveMappingContext`。不要让 UI Only 输入模式吃掉行走。
+- 常态没有 HUD，没有准星，没有小地图。摄影面板是 Slate，不建 UMG uasset。`showdebug enhancedinput` 是验证命令。
+- 水平 FOV 默认 75°。巡航速度 145 cm/s，赶路 260 cm/s，加速度约 450 cm/s²，制动约 600 cm/s²。上坡减速，下坡只略加快。
+- `cairn.HeadBob` 默认很小（约 0.6 cm），设为 0 时完全关闭。这是防晕，不是镜头表演。
+- 不要加冲刺残影、受击反馈、准星扩散。本作没有攻击。

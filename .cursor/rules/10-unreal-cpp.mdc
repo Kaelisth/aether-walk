@@ -1,0 +1,21 @@
+---
+description: UE 5.5 C++ 写法。蒸馏自 unreal-cpp-gameplay，并改到 5.5。
+globs: Source/**/*.{h,cpp,cs}
+alwaysApply: false
+---
+
+# C++ 模块
+
+来源：`unreal-cpp-gameplay`（Apache-2.0，原文针对 5.8）。本工程是 5.5。
+
+- 类前缀与基类一致：`A` Actor，`U` 对象和组件，`F` 结构，`E` 枚举。`GENERATED_BODY()` 是类体第一行。`#include "Name.generated.h"` 是最后一个 include。
+- 持有 `UObject` 的成员用 `UPROPERTY()` + `TObjectPtr<>`。不拥有的引用用 `TWeakObjectPtr<>`。裸指针成员会被 GC 收掉。
+- 构造函数里用 `CreateDefaultSubobject` 并 `SetupAttachment`。运行时组件用 `NewObject` + `RegisterComponent`。
+- 覆盖 `BeginPlay`、`Tick`、`EndPlay` 时调用 `Super`。
+- GameMode 只存在于服务器。单机漫游也把规则放在 GameMode，把输入和摄影 UI 放在 PlayerController，把身体放在 Character。
+- 新模块头文件要加进 `Cairn.Build.cs`。只在 cpp 里用到的模块放 `PrivateDependencyModuleNames`。
+- 编辑器关闭后再做完整编译。Live Coding 只用于函数体。改了 `UPROPERTY` 或函数签名就关掉编辑器重编。
+- 可测的规则放在不依赖 World 的结构体里，并用 `IMPLEMENT_SIMPLE_AUTOMATION_TEST`。测试名以 `Cairn.` 开头。
+- 目标文件使用 `BuildSettingsVersion.V5` 和 `EngineIncludeOrderVersion.Unreal5_5`。
+
+本阶段的模块入口只做着色器目录映射。玩法类按 `Docs/TDD.md` 的名字添加，不另起一套类型。

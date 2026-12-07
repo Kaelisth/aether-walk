@@ -1,0 +1,16 @@
+---
+description: Lumen、Nanite、VSM、曝光和电影级画质档。MegaLights 默认关闭。
+alwaysApply: false
+---
+
+# 渲染
+
+- 动态 GI 和反射用 Lumen。项目打开 Hardware Ray Tracing，并保留 Software Ray Tracing 回退（距离场保持生成）。Virtual Shadow Maps 打开。Nanite 打开。静态光照关闭。
+- 抗锯齿是 TSR（`r.AntiAliasingMethod=4`）。色调映射用引擎的 Filmic / ACES 路径（`r.Tonemapper.Quality=5`）。自动曝光是 Histogram，并打开 Extend Default Luminance Range。
+- 新灯光的默认单位是 Lux。晴天太阳约 120000 lux，作为大气层顶的 Atmosphere Sun Light。不要把方向光留在模板的 10 lux，也不要叠一层青橙色。
+- 曝光范围大约 EV100 6 到 16。Bloom 克制，Lens Flare 关闭。体积光只在云和雾真正遮住太阳时出现，不做成射灯。
+- 纹理流送池请求 8192 MB，同时 `r.Streaming.LimitPoolSizeToVRAM=1`。这是防止设备丢失，不是把画质降到中档。可扩展性组默认 Cinematic（4）。
+- MegaLights 在 5.5 仍是实验功能，单太阳场景不要开（`r.MegaLights.Enable=0`）。
+- Nanite 用于不透明的岩石、悬崖、树干和树根。5.5 的 Landscape 不是 Nanite 网格。带遮罩的草片和松针要单独验证 Nanite Foliage，失败就保持传统网格，不要强开。
+- Nanite Displacement 只在单个英雄岩石材质上打开，不作为全项目开关。
+- 第一次打开若缺少 `/Game/Maps/CairnReach`，是因为地图要由后续编辑器脚本创建。不要为此改回模板关卡当作最终默认地图。

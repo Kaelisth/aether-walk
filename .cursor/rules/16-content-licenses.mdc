@@ -1,0 +1,16 @@
+---
+description: CC0 与禁止再分发的资产、命名、以及谁可以进 git。
+alwaysApply: false
+---
+
+# 内容与许可
+
+来源：`create-game-assets` 的底线是不把生成图当成品。本工程更严：自然资产来自摄影测量或 CC0 扫描。
+
+- `Tools/fetch_cc0.py` 是下载入口。默认 4K。它拒绝 8K 和 EXR。清单是 `Docs/AssetManifest.md`，机器可读副本是 `Docs/catalog.json`。
+- Poly Haven 与 photogrammetry 类 ambientCG 是 CC0，可以下载到 `ContentSource/`。该目录下的下载包被 gitignore。`ContentSource/dem` 的解析高度图是工程文件，要提交。
+- 不要把 Rock035 这类 procedural ambientCG 材质加进目录。脚本会拒绝 technique 不是 `surface-photogrammetry` 的 id。
+- Fab 扫描件用编辑器下载。Sonniss 音频本人下载。两者都不进 git。
+- 导入后的后缀：`_D` 反照率，`_N` 切线空间 OpenGL 法线，`_R` 粗糙度，`_H` 高度，`_AO` 环境光遮蔽。
+- 一张贴图进主材质之前，看它的线性平均亮度是否落在 Art Bible 的区间里。过黑的“电影灰”和过曝的塑料白都退回。
+- 4K 是近景规格。远处宏变化可以用更低的世界空间噪声，但不能靠把近景贴图降到 1K 来省显存。

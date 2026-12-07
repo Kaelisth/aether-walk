@@ -1,0 +1,32 @@
+# Unreal Engine generated and local files
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Downloaded CC0 payloads. Tools/fetch_cc0.py reproduces them from Docs/catalog.json.
+# The authored heightfield under ContentSource/dem is tracked.
+ContentSource/polyhaven/
+ContentSource/ambientcg/
+
+# OS
+.DS_Store
+Thumbs.db

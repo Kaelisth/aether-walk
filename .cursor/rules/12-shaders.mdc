@@ -1,0 +1,18 @@
+---
+description: 着色器目录、自定义材质表达式和反照率。蒸馏自 shader-programming，并改为 UE 5.5 HLSL。
+globs: Shaders/**/*,Source/Cairn/**/*.{h,cpp}
+alwaysApply: false
+---
+
+# 着色器
+
+来源：`shader-programming` 只提供效果概念。实现是 UE HLSL，不把 GLSL 示例原样贴进材质。
+
+- 着色器文件放在 `Shaders/`。虚拟路径是 `/Cairn/...`，由 `FCairnModule::StartupModule` 里的 `AddShaderSourceDirectoryMapping` 映射。模块加载阶段必须保持 `PostConfigInit`。
+- 共享数学放在 `/Cairn/CairnCommon.ush`。六边形平铺、三平面、距离混合、湿润、风场各写独立的 usf，由自定义材质表达式引入。
+- `UMaterialExpression` 子类写在 Runtime 模块 `Cairn`。`Compile`、`GetCaption` 和对 `MaterialCompiler.h` 的包含放在 `#if WITH_EDITOR` 里。不要把整个 UCLASS 编出游戏目标，也不要把它挪到另一个只在编辑器存在的模块。
+- `Cairn.Build.cs` 里 `UnrealEd` 和 `MaterialEditor` 只能出现在 `if (Target.bBuildEditor)` 中。Cook 使用 Game target，`bBuildEditor` 为 false。
+- 不复制 `Engine/Shaders` 里的私有源码。平铺算法按公开的随机平铺方法自己写。
+- 法线用 Poly Haven 的 `nor_gl`。线性反照率下限 0.02，一般上限 0.90，雪最高 0.92。禁止把反照率提成纯白来“提亮”。
+- 湿润按孔隙变暗、粗糙度下降、低洼积水。风来自天气 MPC 的风速和阵风，不用一条均匀的正弦波扫过整片森林。
+- 宏变化用世界空间大尺度混合，近处才看到 4K 微观贴图。陡坡用三平面，避免竖直拉伸。
