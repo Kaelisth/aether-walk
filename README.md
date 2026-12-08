@@ -1,5 +1,19 @@
 # Cairn
 
+下面六张图由 `Tools/render_previews.py` 直接读取 `ContentSource/dem/cairn_reach.r16` 生成，用来在网页上检查分区、路线和五个机位。这是灰盒预览，不是虚幻里的成片。浏览器里走动打开 `Tools/terrain_preview.html`。
+
+![8 km 分区与路线](Docs/previews/00_overview_biomes.png)
+
+![冰斗](Docs/previews/01_alpine_cirque.png)
+
+![融水](Docs/previews/02_glacial_outwash.png)
+
+![峡谷](Docs/previews/03_basalt_canyon.png)
+
+![草甸](Docs/previews/04_wind_meadow.png)
+
+![海岸](Docs/previews/05_coastal_cliffs.png)
+
 Cairn（雾岭）是一条 8 公里的峡湾步行。从冰斗、融水溪、玄武岩峡谷、草甸，走到海岸。没有战斗，没有 HUD。
 
 工程里已经有第一人称行走、天气、摄影模式、地形和树干材质，以及编辑器里的建图脚本。设计合同在 `Docs/TDD.md`，画面标准在 `Docs/ArtBible.md`。PCG 和脚印在 `Docs/PCG_CairnReach.md` 与 `Docs/RVT_Interaction.md`。天气、水体和 Niagara 在 `Docs/Weather_Water_VFX.md`。脚步和环境声在 `Docs/MetaSounds_Audio.md`。性能命令在 `Docs/Profiling.md`。1 公里标杆区的验收清单在 `Docs/AntiAI_VisualAudit.md`。
